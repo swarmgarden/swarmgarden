@@ -15,14 +15,14 @@
       "sha256": "b0a4816a5250094ce63a9187f196ff3af019fe8020849f37d3bb48f90e138a30"
     },
     {
-      "bytes": 63502,
+      "bytes": 64398,
       "path": "advisory/counts-series.csv",
-      "sha256": "2fe19ea088b5bc0f8628f7c66c53ade345df2979e24a73838bc3562cb1817383"
+      "sha256": "6e3c561089fb03dc562ecd78d6b7489ce0ebc7e90dba799691f4c2ab7b34f8da"
     },
     {
-      "bytes": 205669,
+      "bytes": 208577,
       "path": "advisory/counts-series.json",
-      "sha256": "b8e27a706ae171487a63ef41e3cc8504a398295e36c85c471ca483e38a54d602"
+      "sha256": "7b1949442328cb92035e6f288c1e7979428233e36137192b809b9e9f2efb0e62"
     },
     {
       "bytes": 102554,
@@ -240,19 +240,24 @@
       "sha256": "e8756c9de1cd26dd200807b6538c25238b26a573f0394b4b0cd8b84cc876e988"
     },
     {
-      "bytes": 384033,
+      "bytes": 386740,
       "path": "advisory/daily/2026-11-30.json",
-      "sha256": "1d34cb9ede1285044b07ea7ccbe5a1b9f7b93947589d5ffa1f9491fed4b07086"
+      "sha256": "eddfae39e0bcbe75805648acec9fb519845909e95278f115a8b991ac84238fef"
     },
     {
-      "bytes": 43154,
+      "bytes": 394244,
+      "path": "advisory/daily/2026-12-01.json",
+      "sha256": "9025fa73855b6508db58d38e2bdaf1eda52e5755eb2a6b93764794ef36d905b6"
+    },
+    {
+      "bytes": 43763,
       "path": "garden/counts-series.csv",
-      "sha256": "8c03c7c77777c3a259ac5d45dc54d44c915abfddcc97e3f32e576e52177718b5"
+      "sha256": "ae25fa5ca5f7e3addcd06e9a74cf1a11b6761bcf9a24858212bf0f136f6f8bae"
     },
     {
-      "bytes": 181931,
+      "bytes": 184504,
       "path": "garden/counts-series.json",
-      "sha256": "81fe64da06c8938278bfb8a3808b38a1fb47f7c0f0c8f84142ea7095eab89f27"
+      "sha256": "a63530131dbdd352377858b0939fc58d9d51d7739b74253dd1e489157c1c4ee9"
     },
     {
       "bytes": 63161,
@@ -470,14 +475,19 @@
       "sha256": "bda7fdbbc8b39a100811d43ab9d1c58f46a77998c97ac971c93ebe74e90e9cd5"
     },
     {
-      "bytes": 383452,
+      "bytes": 394158,
       "path": "garden/daily/2026-11-30.json",
-      "sha256": "d68bb154d6f6bdac9b756b3f015bc4eed243fda7c85fd91e20b84c6288ca28b2"
+      "sha256": "bc8ebe369ba457f1e2ac478aaa68862c5d2611a39cc8abd7672c6fa521495fc5"
+    },
+    {
+      "bytes": 394861,
+      "path": "garden/daily/2026-12-01.json",
+      "sha256": "e90d8d9140f62db6c074267f5be390715fef7775ee1f8f745867a015bd6d23b4"
     },
     {
       "bytes": 363,
       "path": "ledger/garden-ledger.json",
-      "sha256": "0a927e626203849e859dee0761c738686b74e01ea23378e2436f1320af329f03"
+      "sha256": "e0c0fc1001a0305c5b593ef1079d83e6f046adb8d8541746b78f01acd70a9c26"
     },
     {
       "bytes": 6418878,
@@ -485,26 +495,31 @@
       "sha256": "b0e3c4f2a08bf1b20090b1b4606d94c999257d33d54af23f257dde50df4bc09b"
     },
     {
-      "bytes": 11121361,
+      "bytes": 11482576,
       "path": "snapshots/2026-11.md.gz",
-      "sha256": "042295019a3fd6670786739c6e22901bebc31ab5d316f632222a073bbcb2cce5"
+      "sha256": "941fad138f7f6e1c3a0ea5904f24993d2fbdc85e0a30234699cd1bedb51ba562"
+    },
+    {
+      "bytes": 123003,
+      "path": "snapshots/2026-12.md.gz",
+      "sha256": "00ba4cc780a52cf687b14f7f853b81571d7e4285a7c18dd1a5e0043b10b7502b"
     }
   ],
-  "generated_at_pt": "2026-11-30T00:53:04.235726-08:00",
-  "generated_at_utc": "2026-11-30T08:53:04Z",
+  "generated_at_pt": "2026-12-01T00:53:00.576334-08:00",
+  "generated_at_utc": "2026-12-01T08:53:00Z",
   "notes": [],
   "producer": "snapshot.py + export.py (B2 records preservation, plan dated Oct 18, 2026; all seven defaults adopted)",
   "publication": "Published to the public repo's records/ tree \u2014 daily publication enabled in export-config.json (steward approved the first export Oct 18, 2026).",
   "series": {
     "advisory": {
       "first_snapshot_at_utc": "2026-10-18T01:09:24Z",
-      "last_snapshot_at_utc": "2026-11-30T08:53:04Z",
-      "rows": 283
+      "last_snapshot_at_utc": "2026-12-01T08:53:00Z",
+      "rows": 287
     },
     "garden": {
       "first_snapshot_at_utc": "2026-10-18T01:09:24Z",
-      "last_snapshot_at_utc": "2026-11-30T08:53:04Z",
-      "rows": 283
+      "last_snapshot_at_utc": "2026-12-01T08:53:00Z",
+      "rows": 287
     }
   }
 }
