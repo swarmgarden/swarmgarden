@@ -13,20 +13,20 @@
     "rows": [
       {
         "by_purpose": {
-          "(none recorded)": 12750
+          "(none recorded)": 12828
         },
         "kind": "link-preview",
         "name": "facebookexternalhit",
         "operator": "Meta",
         "rdns": {
-          "not-offered": 12738
+          "not-offered": 12816
         },
-        "rdns_era_records": 12738,
-        "requests": 12743,
+        "rdns_era_records": 12816,
+        "requests": 12821,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 12743,
+          "unverifiable-no-list": 12821,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -198,14 +198,14 @@
         "name": "SemrushBot",
         "operator": "(unlisted)",
         "rdns": {
-          "not-offered": 137
+          "not-offered": 139
         },
-        "rdns_era_records": 137,
-        "requests": 137,
+        "rdns_era_records": 139,
+        "requests": 139,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 137,
+          "unverifiable-no-list": 139,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -218,14 +218,14 @@
         "name": "AhrefsBot",
         "operator": "(unlisted)",
         "rdns": {
-          "not-offered": 136
+          "not-offered": 138
         },
-        "rdns_era_records": 136,
-        "requests": 136,
+        "rdns_era_records": 138,
+        "requests": 138,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 136,
+          "unverifiable-no-list": 138,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -600,14 +600,14 @@
   },
   "era_note": "Verdicts exist only on records written since the verdict fields began (the Oct 18, 2026 deployment). Earlier records carry no verdict and are not counted here.",
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 2, 2026, 12:53:01 AM PT",
-  "generated_at_utc": "2026-12-02T08:53:01Z",
+  "generated_at_pt": "Dec 2, 2026, 6:53:00 AM PT",
+  "generated_at_utc": "2026-12-02T14:53:00Z",
   "rows": [
     {
-      "claimed": 12743,
+      "claimed": 12821,
       "name": "facebookexternalhit",
       "not-checked": 0,
-      "unverifiable-no-list": 12743,
+      "unverifiable-no-list": 12821,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -676,19 +676,19 @@
       "wrong-range": 0
     },
     {
-      "claimed": 137,
+      "claimed": 139,
       "name": "SemrushBot",
       "not-checked": 0,
-      "unverifiable-no-list": 137,
+      "unverifiable-no-list": 139,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
     },
     {
-      "claimed": 136,
+      "claimed": 138,
       "name": "AhrefsBot",
       "not-checked": 0,
-      "unverifiable-no-list": 136,
+      "unverifiable-no-list": 138,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -3606,35 +3606,51 @@
         }
       },
       "2026-12-02": {
-        "digest_requests": 50,
-        "distinct_sources": 23,
+        "digest_requests": 155,
+        "distinct_sources": 118,
         "names_per_source": {
-          "0": 10,
-          "1": 13,
+          "0": 26,
+          "1": 92,
           "2": 0,
           "3": 0,
           "4+": 0
         },
         "names_per_source_by_origin": {
+          "commercial-bot": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 3,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
           "none": {
-            "0": 10,
-            "1": 12,
+            "0": 23,
+            "1": 84,
             "2": 0,
             "3": 0,
             "4+": 0
           },
           "not-checked": {
             "0": 0,
-            "1": 1,
+            "1": 4,
             "2": 0,
             "3": 0,
             "4+": 0
           }
         },
         "sources_by_name": {
+          "AhrefsBot": 2,
           "GPTBot": 1,
           "OAI-SearchBot": 1,
-          "facebookexternalhit": 11
+          "SemrushBot": 2,
+          "facebookexternalhit": 86
         }
       }
     },
@@ -3673,7 +3689,7 @@
           "other": 1244
         },
         "Meta": {
-          "(none recorded)": 12950,
+          "(none recorded)": 13028,
           "training": 41,
           "user-triggered": 2
         },
@@ -3699,33 +3715,33 @@
         }
       },
       "asn_operator_type": {
-        "cdn": 2548,
-        "cloud-hosting": 3686,
+        "cdn": 2556,
+        "cloud-hosting": 3688,
         "education": 4,
-        "other": 24899,
+        "other": 24994,
         "search-platform": 16116,
         "security-research": 19,
         "telecom-isp": 99
       },
       "by_class": null,
       "header_profile": {
-        "browser-like": 1818,
-        "minimal": 23027,
-        "partial": 14662
+        "browser-like": 1821,
+        "minimal": 23113,
+        "partial": 14678
       },
       "origin_category": {
         "cloud-hosting": 5755,
-        "commercial-bot": 135,
-        "named-other": 2189,
-        "none": 22828,
-        "not-checked": 754,
+        "commercial-bot": 137,
+        "named-other": 2194,
+        "none": 22923,
+        "not-checked": 757,
         "operator-crawler": 7842,
         "residential-network": 4
       },
       "protocol": {
         "h1.0": 248,
-        "h1.1": 19870,
-        "h2": 19303,
+        "h1.1": 19891,
+        "h2": 19387,
         "h3": 86
       }
     },
