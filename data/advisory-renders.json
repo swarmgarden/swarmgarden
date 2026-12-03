@@ -1,7 +1,7 @@
 {
   "by_cls": {
-    "automation": 48,
-    "browser": 220,
+    "automation": 49,
+    "browser": 221,
     "unknown": 1
   },
   "by_day": {
@@ -50,12 +50,12 @@
     "2026-11-30": 2,
     "2026-12-01": 3,
     "2026-12-02": 1,
-    "2026-12-03": 2
+    "2026-12-03": 4
   },
   "by_path": {
     "/": 155,
     "/agent-page": 13,
-    "/blog": 29,
+    "/blog": 30,
     "/dashboard": 6,
     "/dashboard.html": 1,
     "/data": 13,
@@ -63,13 +63,13 @@
     "/data/garden": 11,
     "/hypothesis-register": 2,
     "/index.html": 1,
-    "/research": 31,
+    "/research": 32,
     "/tollbooth": 1
   },
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 3, 2026, 6:53:03 AM PT",
-  "generated_at_utc": "2026-12-03T14:53:03Z",
+  "generated_at_pt": "Dec 3, 2026, 12:52:58 PM PT",
+  "generated_at_utc": "2026-12-03T20:52:58Z",
   "note": "Render-signalled claims: the site's pages report a render after it happens, and the claim is kept under this name. A claim, forgeable in principle; not an arrival; it enters neither the request record, the counts, nor the ledger. On the Garden the endpoint stands gated shut by design, so its file records zero. Days are UTC days, as recorded. Coverage: the reporting script fires from the home page and the named content pages (research, blog, agent page, hypothesis register) since Oct 19, 2026; earlier claims come from the home and dashboard pages only. The Worker-rendered /data pages (the index and both per-site pages) carry the same beacon from Oct 19, 2026 (W7); before that, no /data page reported a render. The companion-join rendering file (<site>-rendering.json) was retired Oct 19, 2026 \u2014 it structurally read zero and measured logging, not rendering; this beacon is the sole render instrument.",
   "site": "advisory",
-  "total": 269
+  "total": 271
 }
