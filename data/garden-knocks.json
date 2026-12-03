@@ -5,7 +5,7 @@
     "questions": 1,
     "render-claim": 1,
     "signal": 1,
-    "unrouted": 186
+    "unrouted": 190
   },
   "by_channel_code": {
     "human-press": {
@@ -25,24 +25,24 @@
       "unknown-nonce": 1
     },
     "unrouted": {
-      "no-code (non-JSON refusal)": 186
+      "no-code (non-JSON refusal)": 190
     }
   },
   "by_cls": {
     "agent-claimed": 4,
     "automation": 20,
     "browser": 132,
-    "unknown": 36
+    "unknown": 40
   },
   "by_cname": {
-    "": 187,
+    "": 191,
     "ChatGPT-User": 1,
     "Meta Web Indexer": 1,
     "Meta-ExternalFetcher": 1,
     "OAI-SearchBot": 2
   },
   "by_code": {
-    "no-code (non-JSON refusal)": 186,
+    "no-code (non-JSON refusal)": 190,
     "off-format": 3,
     "rate-limited": 1,
     "render-not-open": 1,
@@ -85,7 +85,8 @@
     "2026-11-29": 1,
     "2026-11-30": 1,
     "2026-12-01": 2,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 4
   },
   "by_day_pt": {
     "2026-10-18": 7,
@@ -125,17 +126,18 @@
     "2026-11-29": 1,
     "2026-11-30": 2,
     "2026-12-01": 1,
-    "2026-12-02": 1
+    "2026-12-02": 4,
+    "2026-12-03": 1
   },
   "by_length": {
     "0": 3,
-    "1-100": 131,
+    "1-100": 133,
     "1001-10000": 13,
-    "101-1000": 31,
+    "101-1000": 33,
     "not recorded": 14
   },
   "by_origin": {
-    "external": 186,
+    "external": 190,
     "steward-test": 6
   },
   "by_route": {
@@ -145,7 +147,6 @@
     "/_flight": 1,
     "/_next/rsc": 1,
     "/api": 6,
-    "/api/audit": 1,
     "/api/gql": 4,
     "/api/graphql": 5,
     "/api/v1/human-press": 2,
@@ -159,28 +160,29 @@
     "/new/wp-json/batch/v1": 2,
     "/site/wp-json/batch/v1": 2,
     "/wordpress/wp-json/batch/v1": 2,
+    "/wp-admin/admin-ajax.php": 2,
     "/wp-json/Batch/v1": 2,
     "/wp-json/batch/v1": 10,
     "/wp-json/batch/v1/": 2,
     "/wp/wp-json/batch/v1": 2,
-    "/xmlrpc.php": 12
+    "/xmlrpc.php": 14
   },
-  "by_route_folded": 16,
+  "by_route_folded": 17,
   "by_status": {
     "400": 3,
-    "404": 96,
+    "404": 100,
     "405": 91,
     "429": 1,
     "503": 1
   },
-  "distinct_routes": 41,
+  "distinct_routes": 42,
   "format": "swarm-garden-knocks/v2",
-  "generated_at_pt": "Dec 2, 2026, 6:52:58 PM PT",
-  "generated_at_utc": "2026-12-03T02:52:58Z",
+  "generated_at_pt": "Dec 3, 2026, 12:52:59 AM PT",
+  "generated_at_utc": "2026-12-03T08:52:59Z",
   "note": "Refused POST attempts, recorded since the attempt counter began (the Oct 18, 2026 deployment). An attempt is a knock, not a submission: successful POSTs are not counted here \u2014 each channel counts its own (see successes) \u2014 and request bodies are never stored. A stored refusal code of '' means the refusal body was not JSON; it is published here as 'no-code (non-JSON refusal)'. Days are UTC days in by_day, as recorded; by_day_pt folds the same rows by Pacific day. Origin (Oct 19, 2026): 'steward-test' knocks are the stewards' own verification attempts, labelled at write time from this build forward and backfilled once for the rows already on record from the Oct 18/19 build record; everything else is 'external'. content_length records a refused POST's declared body size in bytes (by_length) \u2014 a number, never the body; rows from before Oct 19, 2026 carry none and fold into 'not recorded'.",
   "site": "garden",
   "successes": {
-    "as_of": "2026-12-03T02:53:06.442Z",
+    "as_of": "2026-12-03T08:53:06.858Z",
     "human_presses": 17,
     "note": "The same channels' successes, read from the channels' own counters in the same keyed pull as the refusals above. A refusal count beside a success count is context, not a rate.",
     "notes": {
@@ -191,7 +193,7 @@
     "signals_completed": 1,
     "submissions_receipts_issued": 0
   },
-  "total": 192,
+  "total": 196,
   "unrouted_by_route": [
     {
       "cls": "browser",
@@ -201,7 +203,7 @@
     },
     {
       "cls": "unknown",
-      "count": 9,
+      "count": 11,
       "route": "/xmlrpc.php",
       "status": 404
     },
@@ -317,6 +319,12 @@
       "cls": "browser",
       "count": 2,
       "route": "/wordpress/wp-json/batch/v1",
+      "status": 404
+    },
+    {
+      "cls": "unknown",
+      "count": 2,
+      "route": "/wp-admin/admin-ajax.php",
       "status": 404
     },
     {
