@@ -5,7 +5,7 @@
     "questions": 1,
     "render-claim": 1,
     "signal": 1,
-    "unrouted": 191
+    "unrouted": 193
   },
   "by_channel_code": {
     "human-press": {
@@ -25,24 +25,24 @@
       "unknown-nonce": 1
     },
     "unrouted": {
-      "no-code (non-JSON refusal)": 191
+      "no-code (non-JSON refusal)": 193
     }
   },
   "by_cls": {
     "agent-claimed": 4,
     "automation": 20,
-    "browser": 132,
+    "browser": 134,
     "unknown": 41
   },
   "by_cname": {
-    "": 192,
+    "": 194,
     "ChatGPT-User": 1,
     "Meta Web Indexer": 1,
     "Meta-ExternalFetcher": 1,
     "OAI-SearchBot": 2
   },
   "by_code": {
-    "no-code (non-JSON refusal)": 191,
+    "no-code (non-JSON refusal)": 193,
     "off-format": 3,
     "rate-limited": 1,
     "render-not-open": 1,
@@ -86,7 +86,8 @@
     "2026-11-30": 1,
     "2026-12-01": 2,
     "2026-12-02": 1,
-    "2026-12-03": 5
+    "2026-12-03": 6,
+    "2026-12-04": 1
   },
   "by_day_pt": {
     "2026-10-18": 7,
@@ -127,21 +128,21 @@
     "2026-11-30": 2,
     "2026-12-01": 1,
     "2026-12-02": 4,
-    "2026-12-03": 2
+    "2026-12-03": 4
   },
   "by_length": {
     "0": 3,
-    "1-100": 133,
+    "1-100": 135,
     "1001-10000": 13,
     "101-1000": 34,
     "not recorded": 14
   },
   "by_origin": {
-    "external": 191,
+    "external": 193,
     "steward-test": 6
   },
   "by_route": {
-    "/": 91,
+    "/": 93,
     "/.netlify/functions/visit": 2,
     "//wp-json/batch/v1": 2,
     "/_flight": 1,
@@ -171,18 +172,18 @@
   "by_status": {
     "400": 3,
     "404": 101,
-    "405": 91,
+    "405": 93,
     "429": 1,
     "503": 1
   },
   "distinct_routes": 42,
   "format": "swarm-garden-knocks/v2",
-  "generated_at_pt": "Dec 3, 2026, 12:52:58 PM PT",
-  "generated_at_utc": "2026-12-03T20:52:58Z",
+  "generated_at_pt": "Dec 3, 2026, 6:52:58 PM PT",
+  "generated_at_utc": "2026-12-04T02:52:58Z",
   "note": "Refused POST attempts, recorded since the attempt counter began (the Oct 18, 2026 deployment). An attempt is a knock, not a submission: successful POSTs are not counted here \u2014 each channel counts its own (see successes) \u2014 and request bodies are never stored. A stored refusal code of '' means the refusal body was not JSON; it is published here as 'no-code (non-JSON refusal)'. Days are UTC days in by_day, as recorded; by_day_pt folds the same rows by Pacific day. Origin (Oct 19, 2026): 'steward-test' knocks are the stewards' own verification attempts, labelled at write time from this build forward and backfilled once for the rows already on record from the Oct 18/19 build record; everything else is 'external'. content_length records a refused POST's declared body size in bytes (by_length) \u2014 a number, never the body; rows from before Oct 19, 2026 carry none and fold into 'not recorded'.",
   "site": "garden",
   "successes": {
-    "as_of": "2026-12-03T20:53:07.345Z",
+    "as_of": "2026-12-04T02:53:06.009Z",
     "human_presses": 17,
     "note": "The same channels' successes, read from the channels' own counters in the same keyed pull as the refusals above. A refusal count beside a success count is context, not a rate.",
     "notes": {
@@ -193,11 +194,11 @@
     "signals_completed": 1,
     "submissions_receipts_issued": 0
   },
-  "total": 197,
+  "total": 199,
   "unrouted_by_route": [
     {
       "cls": "browser",
-      "count": 78,
+      "count": 80,
       "route": "/",
       "status": 405
     },
