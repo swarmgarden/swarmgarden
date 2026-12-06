@@ -1,6 +1,6 @@
 {
   "bot_auth": {
-    "absent_total": 59178,
+    "absent_total": 59435,
     "by_name": [
       {
         "name": "(no claimed name)",
@@ -54,20 +54,20 @@
     "rows": [
       {
         "by_purpose": {
-          "(none recorded)": 13989
+          "(none recorded)": 14068
         },
         "kind": "link-preview",
         "name": "facebookexternalhit",
         "operator": "Meta",
         "rdns": {
-          "not-offered": 13981
+          "not-offered": 14060
         },
-        "rdns_era_records": 13981,
-        "requests": 13984,
+        "rdns_era_records": 14060,
+        "requests": 14063,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 13984,
+          "unverifiable-no-list": 14063,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -146,21 +146,21 @@
       },
       {
         "by_purpose": {
-          "search": 141
+          "search": 142
         },
         "kind": "search",
         "name": "OAI-SearchBot",
         "operator": "OpenAI",
         "rdns": {
-          "not-offered": 136
+          "not-offered": 137
         },
-        "rdns_era_records": 136,
-        "requests": 139,
+        "rdns_era_records": 137,
+        "requests": 140,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
           "unverifiable-no-list": 0,
-          "verified-range": 139,
+          "verified-range": 140,
           "wrong-range": 0
         },
         "verified_share_of_checkable": "100.0%",
@@ -618,14 +618,14 @@
   },
   "era_note": "Verdicts exist only on records written since the verdict fields began (the Oct 18, 2026 deployment). Earlier records carry no verdict and are not counted here.",
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 6, 2026, 12:53:00 AM PT",
-  "generated_at_utc": "2026-12-06T08:53:00Z",
+  "generated_at_pt": "Dec 6, 2026, 6:53:00 AM PT",
+  "generated_at_utc": "2026-12-06T14:53:00Z",
   "rows": [
     {
-      "claimed": 13984,
+      "claimed": 14063,
       "name": "facebookexternalhit",
       "not-checked": 0,
-      "unverifiable-no-list": 13984,
+      "unverifiable-no-list": 14063,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -658,11 +658,11 @@
       "wrong-range": 0
     },
     {
-      "claimed": 139,
+      "claimed": 140,
       "name": "OAI-SearchBot",
       "not-checked": 0,
       "unverifiable-no-list": 0,
-      "verified-range": 139,
+      "verified-range": 140,
       "verified_share_of_checkable": "100.0%",
       "wrong-range": 0
     },
@@ -2283,14 +2283,14 @@
           },
           "none": {
             "0": 70,
-            "1": 269,
+            "1": 270,
             "2": 0,
             "3": 0,
             "4+": 0
           },
           "not-checked": {
             "0": 4,
-            "1": 7,
+            "1": 6,
             "2": 0,
             "3": 0,
             "4+": 0
@@ -3060,14 +3060,14 @@
           },
           "none": {
             "0": 75,
-            "1": 276,
+            "1": 275,
             "2": 0,
             "3": 0,
             "4+": 0
           },
           "not-checked": {
             "0": 6,
-            "1": 6,
+            "1": 7,
             "2": 0,
             "3": 0,
             "4+": 0
@@ -3716,16 +3716,23 @@
         }
       },
       "2026-12-06": {
-        "digest_requests": 35,
-        "distinct_sources": 20,
+        "digest_requests": 295,
+        "distinct_sources": 113,
         "names_per_source": {
-          "0": 7,
-          "1": 13,
+          "0": 25,
+          "1": 88,
           "2": 0,
           "3": 0,
           "4+": 0
         },
         "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
           "named-other": {
             "0": 1,
             "1": 0,
@@ -3734,8 +3741,8 @@
             "4+": 0
           },
           "none": {
-            "0": 6,
-            "1": 12,
+            "0": 23,
+            "1": 87,
             "2": 0,
             "3": 0,
             "4+": 0
@@ -3750,7 +3757,8 @@
         },
         "sources_by_name": {
           "Applebot": 1,
-          "facebookexternalhit": 12
+          "OAI-SearchBot": 1,
+          "facebookexternalhit": 86
         }
       }
     },
@@ -3786,7 +3794,7 @@
           "other": 23
         },
         "Meta": {
-          "(none recorded)": 14111,
+          "(none recorded)": 14190,
           "training": 66,
           "user-triggered": 2
         },
@@ -3794,7 +3802,7 @@
           "(none recorded)": 35
         },
         "OpenAI": {
-          "search": 141,
+          "search": 142,
           "training": 114,
           "user-triggered": 24
         },
@@ -3807,18 +3815,18 @@
         }
       },
       "asn_operator_type": {
-        "cdn": 24316,
-        "cloud-hosting": 2872,
+        "cdn": 24427,
+        "cloud-hosting": 2882,
         "education": 10,
-        "other": 24141,
-        "search-platform": 7881,
+        "other": 24230,
+        "search-platform": 7928,
         "security-research": 26,
         "telecom-isp": 136
       },
       "by_class": {
         "agent-claimed": {},
         "automation": {
-          "generic-bot-token": 1030,
+          "generic-bot-token": 1038,
           "http-library/tool: axios": 4,
           "http-library/tool: curl": 794,
           "http-library/tool: go-http-client": 77,
@@ -3826,64 +3834,64 @@
           "http-library/tool: java": 1,
           "http-library/tool: python-aiohttp": 27,
           "http-library/tool: python-httpx": 11,
-          "http-library/tool: python-requests": 61,
+          "http-library/tool: python-requests": 62,
           "named-crawler (dictionary)": 1094,
           "other-automation": 9
         },
         "browser": {
-          "chrome": 8531,
+          "chrome": 8581,
           "edge": 239,
           "firefox": 440,
           "opera": 15,
-          "safari": 2616
+          "safari": 2623
         },
         "unknown": {
           "library/tool: scrapy": 5,
-          "no-UA": 21009,
+          "no-UA": 21111,
           "token: (all other tokens, small-n folded)": 107,
           "token: Bun": 164,
           "token: Dalvik": 15,
-          "token: Hello": 221,
+          "token: Hello": 223,
           "token: Mozilla": 5778,
           "token: Mozlila": 48,
           "token: TLM-Audit-Scanner": 66,
-          "token: facebookexternalhit": 13989,
+          "token: facebookexternalhit": 14068,
           "token: fasthttp": 12,
-          "token: http:": 1537,
+          "token: http:": 1541,
           "token: panscient.com": 45,
-          "token: swarm-garden-export": 244,
-          "token: swarm-garden-snapshot": 515
+          "token: swarm-garden-export": 245,
+          "token: swarm-garden-snapshot": 517
         }
       },
       "header_profile": {
-        "browser-like": 1985,
-        "minimal": 46510,
-        "partial": 6820
+        "browser-like": 1988,
+        "minimal": 46746,
+        "partial": 6839
       },
       "headless_markers_by_class": {
         "automation": 8
       },
       "origin_category": {
-        "cloud-hosting": 7205,
+        "cloud-hosting": 7252,
         "commercial-bot": 69,
         "named-other": 1845,
-        "none": 44269,
+        "none": 44480,
         "not-checked": 1092,
         "operator-crawler": 820,
         "residential-network": 15
       },
       "protocol": {
         "h1.0": 40,
-        "h1.1": 18584,
-        "h2": 36589,
+        "h1.1": 18676,
+        "h2": 36755,
         "h3": 102
       },
       "ua_completeness": {
         "comment-no-version": 1,
-        "empty": 21009,
-        "full": 34445,
-        "product+version": 2295,
-        "product-only": 1632
+        "empty": 21111,
+        "full": 34590,
+        "product+version": 2301,
+        "product-only": 1636
       },
       "ua_family": {
         "axios": 4,
@@ -3891,10 +3899,10 @@
         "go-http-client": 77,
         "headless-chrome": 8,
         "java": 1,
-        "other": 58394,
+        "other": 58650,
         "python-aiohttp": 27,
         "python-httpx": 11,
-        "python-requests": 61,
+        "python-requests": 62,
         "scrapy": 5
       }
     },
