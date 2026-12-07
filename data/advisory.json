@@ -14,39 +14,39 @@
       {
         "label": "agent-claimed",
         "note": "a claim \u2014 the request's user-agent announced it; not a verification",
-        "value": 3423
+        "value": 3424
       },
       {
         "label": "browser",
         "note": "",
-        "value": 14365
+        "value": 14398
       },
       {
         "label": "automation",
         "note": "",
-        "value": 10977
+        "value": 10992
       },
       {
         "label": "unknown",
         "note": "",
-        "value": 21778
+        "value": 21863
       }
     ],
     "by_status": [
       {
         "label": "Responses with status 200",
         "note": "",
-        "value": 26153
+        "value": 26270
       },
       {
         "label": "Responses with status 404",
         "note": "",
-        "value": 22913
+        "value": 22924
       },
       {
         "label": "Responses with status 307",
         "note": "",
-        "value": 1436
+        "value": 1442
       },
       {
         "label": "Responses with status 402",
@@ -64,32 +64,32 @@
         "value": 9
       }
     ],
-    "fetches_including_record_reads": 49455,
+    "fetches_including_record_reads": 49584,
     "record_reads": {
-      "counts_read": 351,
+      "counts_read": 352,
       "ledger_read": 6,
-      "total": 357
+      "total": 358
     },
     "rows": [
       {
         "label": "Total HTTP fetches",
         "note": "HTTP fetches since Oct 17, 2026 \u2014 content requests; redirect responses counted separately. Since Oct 21, 2026 the record's own gauge-reads are excluded (see the record reads row). Requests, not readers.",
-        "value": 49098
+        "value": 49226
       },
       {
         "label": "Record reads",
-        "note": "The record measuring itself: counts-read 351 (reads of the public counts payload) + ledger-read 6 (reads of the public ledger file), by the stewards' instruments and any outside reader. Recorded and published here; excluded from the fetch total above since Oct 21, 2026.",
-        "value": 357
+        "note": "The record measuring itself: counts-read 352 (reads of the public counts payload) + ledger-read 6 (reads of the public ledger file), by the stewards' instruments and any outside reader. Recorded and published here; excluded from the fetch total above since Oct 21, 2026.",
+        "value": 358
       },
       {
         "label": "Redirect responses",
         "note": "Responses with a 3xx status \u2014 the platform's canonicalization redirects and moved addresses. Counted, and never folded into the fetch total.",
-        "value": 1445
+        "value": 1451
       },
       {
         "label": "All requests recorded",
         "note": "Every request recorded at the edge in the window \u2014 fetches plus redirect responses.",
-        "value": 50900
+        "value": 51035
       },
       {
         "label": "Verified agent arrivals on record",
@@ -114,8 +114,8 @@
     ]
   },
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 7, 2026, 12:52:58 AM PT",
-  "generated_at_utc": "2026-12-07T08:52:58Z",
+  "generated_at_pt": "Dec 7, 2026, 6:53:11 AM PT",
+  "generated_at_utc": "2026-12-07T14:53:11Z",
   "licence": "CC BY 4.0 \u2014 republish freely with attribution to the Swarm Garden record; keep each figure's counting window and as-of time attached to it.",
   "networks": {
     "basis": "Every request recorded for this site over the counting window \u2014 HTTP fetches and redirect responses alike \u2014 grouped by the network fields written on each record, from this run's dataset pull: the same basis as the countries part.",
@@ -127,13 +127,13 @@
         "asn": "32934",
         "network": "Meta Platforms Ireland Limited",
         "organization": "Meta Platforms Ireland Limited",
-        "requests": 14589
+        "requests": 14667
       },
       {
         "asn": "15169",
         "network": "Google LLC",
         "organization": "Google LLC",
-        "requests": 10559
+        "requests": 10567
       },
       {
         "asn": "396982",
@@ -145,7 +145,7 @@
         "asn": "13335",
         "network": "Cloudflare, Inc.",
         "organization": "Cloudflare, Inc.",
-        "requests": 2678
+        "requests": 2682
       },
       {
         "asn": "48090",
@@ -169,25 +169,25 @@
         "asn": "132203",
         "network": "6 COLLYER QUAY",
         "organization": "6 COLLYER QUAY",
-        "requests": 1225
+        "requests": 1229
       },
       {
         "asn": "8075",
         "network": "Microsoft Corporation",
         "organization": "Microsoft Corporation",
-        "requests": 580
+        "requests": 582
       },
       {
         "asn": "8075",
         "network": "Microsoft Limited",
         "organization": "Microsoft Limited",
-        "requests": 570
+        "requests": 571
       },
       {
         "asn": "132203",
         "network": "16 COLLYER QUAY # 18-29 INCOME AT RAFFLES",
         "organization": "16 COLLYER QUAY # 18-29 INCOME AT RAFFLES",
-        "requests": 462
+        "requests": 463
       },
       {
         "asn": "132203",
@@ -208,16 +208,16 @@
         "requests": 282
       },
       {
+        "asn": "24940",
+        "network": "Hetzner Online GmbH",
+        "organization": "Hetzner Online GmbH",
+        "requests": 262
+      },
+      {
         "asn": "197170",
         "network": "TechTies Inc.",
         "organization": "TechTies Inc.",
         "requests": 251
-      },
-      {
-        "asn": "24940",
-        "network": "Hetzner Online GmbH",
-        "organization": "Hetzner Online GmbH",
-        "requests": 246
       },
       {
         "asn": "19318",
@@ -295,7 +295,7 @@
         "asn": "18779",
         "network": "Code200 UAB",
         "organization": "Code200 UAB",
-        "requests": 134
+        "requests": 139
       },
       {
         "asn": "36352",
@@ -319,7 +319,7 @@
         "asn": "45090",
         "network": "Tencent cloud computing (Beijing) Co., Ltd.",
         "organization": "Tencent cloud computing (Beijing) Co., Ltd.",
-        "requests": 113
+        "requests": 114
       },
       {
         "asn": "202412",
@@ -400,22 +400,22 @@
         "requests": 54
       },
       {
-        "asn": "24940",
-        "network": "HOS-154686",
-        "organization": "HOS-154686",
-        "requests": 53
-      },
-      {
         "asn": "132203",
         "network": "ACEVILLE PTE.LTD.",
         "organization": "ACEVILLE PTE.LTD.",
-        "requests": 52
+        "requests": 53
       },
       {
         "asn": "403005",
         "network": "Blatant Technologies, LLC",
         "organization": "Blatant Technologies, LLC",
-        "requests": 52
+        "requests": 53
+      },
+      {
+        "asn": "24940",
+        "network": "HOS-154686",
+        "organization": "HOS-154686",
+        "requests": 53
       },
       {
         "asn": "4811",
@@ -442,6 +442,12 @@
         "requests": 46
       },
       {
+        "asn": "31898",
+        "network": "Oracle Corporation",
+        "organization": "Oracle Corporation",
+        "requests": 46
+      },
+      {
         "asn": "45102",
         "network": "Alibaba Cloud (Singapore) Private Limited",
         "organization": "Alibaba Cloud (Singapore) Private Limited",
@@ -464,12 +470,6 @@
         "network": "PRCDN Consumer Pool",
         "organization": "PRCDN Consumer Pool",
         "requests": 40
-      },
-      {
-        "asn": "31898",
-        "network": "Oracle Corporation",
-        "organization": "Oracle Corporation",
-        "requests": 39
       },
       {
         "asn": "24560",
@@ -634,6 +634,12 @@
         "requests": 24
       },
       {
+        "asn": "398324",
+        "network": "Censys, Inc.",
+        "organization": "Censys, Inc.",
+        "requests": 23
+      },
+      {
         "asn": "209413",
         "network": "DEDIK SERVICES LIMITED",
         "organization": "DEDIK SERVICES LIMITED",
@@ -650,12 +656,6 @@
         "network": "M247 LTD Istanbul Infrastructure",
         "organization": "M247 LTD Istanbul Infrastructure",
         "requests": 22
-      },
-      {
-        "asn": "398324",
-        "network": "Censys, Inc.",
-        "organization": "Censys, Inc.",
-        "requests": 21
       },
       {
         "asn": "60068",
@@ -1228,6 +1228,12 @@
         "requests": 6
       },
       {
+        "asn": "211298",
+        "network": "Driftnet Ltd",
+        "organization": "Driftnet Ltd",
+        "requests": 6
+      },
+      {
         "asn": "42611",
         "network": "Full Fibre Limited",
         "organization": "Full Fibre Limited",
@@ -1306,12 +1312,6 @@
         "requests": 5
       },
       {
-        "asn": "211298",
-        "network": "Driftnet Ltd",
-        "organization": "Driftnet Ltd",
-        "requests": 5
-      },
-      {
         "asn": "5384",
         "network": "Emirates Telecommunications Corporation",
         "organization": "Emirates Telecommunications Corporation",
@@ -1379,39 +1379,39 @@
       }
     ],
     "suppression": {
-      "folded_networks": 629,
-      "folded_requests": 966,
+      "folded_networks": 630,
+      "folded_requests": 968,
       "rule": "Networks with fewer than 5 requests in the window are folded into a single remainder. The number of networks folded and their combined requests are printed here; no folded network is named.",
       "threshold": 5
     },
-    "window_total": 50902
+    "window_total": 51036
   },
   "pull_status": "ok",
   "referrers": {
     "basis": "Every request recorded for this site over the counting window \u2014 HTTP fetches and redirect responses alike \u2014 counted by the site's own keyed stats at this run's pull. The countries file reads the same window and record set from the dataset grouping in the same run, so the two totals can differ by the requests that land between the pulls.",
     "era_note": "Publication of these aggregates begins Oct 19, 2026. Recorded referers run from the counting window's first day, Oct 17, 2026.",
-    "no_referer_recorded": 46259,
+    "no_referer_recorded": 46377,
     "note": "The referer is a claim sent by the browser. It is often absent or stripped \u2014 social apps and in-app browsers frequently send none, or only a generic shim host \u2014 so platform figures are a LOWER BOUND. 'No referer recorded' is the honest name for the empty bucket (never 'direct'): the window total minus the grouped hosts, also absorbing the rare unparseable referer. Federated hosts \u2014 Mastodon instances and the like \u2014 are deliberately not grouped into a platform: each prints as its own host. Grouping is a reading aid, never a replacement for the record: the raw host is printed beside every grouped name. Only hosts publish \u2014 never a full referer value, path, or query.",
     "rows": [
       {
         "hosts": [
           {
             "host": "bayareaswarmwarning.com",
-            "requests": 3291
+            "requests": 3303
           }
         ],
         "name": "bayareaswarmwarning.com",
-        "requests": 3291
+        "requests": 3303
       },
       {
         "hosts": [
           {
             "host": "www.bayareaswarmwarning.com",
-            "requests": 880
+            "requests": 884
           }
         ],
         "name": "www.bayareaswarmwarning.com",
-        "requests": 880
+        "requests": 884
       },
       {
         "hosts": [
@@ -1437,7 +1437,7 @@
         "hosts": [
           {
             "host": "www.google.com",
-            "requests": 88
+            "requests": 89
           },
           {
             "host": "gemini.google.com",
@@ -1449,7 +1449,7 @@
           }
         ],
         "name": "Google (search)",
-        "requests": 91
+        "requests": 92
       },
       {
         "hosts": [
@@ -1500,7 +1500,7 @@
       "rule": "Referrer groups with fewer than 5 requests in the window are folded into a single remainder. The numbers of groups and hosts folded and their combined requests are printed here; no folded group or host is named. The account's workers.dev staging hostname also drops into this remainder, unnamed, whenever it appears \u2014 it never publishes.",
       "threshold": 5
     },
-    "window_total": 50900
+    "window_total": 51035
   },
   "site": "advisory",
   "site_label": "Advisory \u2014 bayareaswarmwarning.com",
