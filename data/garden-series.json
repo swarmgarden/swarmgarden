@@ -701,18 +701,18 @@
       "unknown": 342
     },
     {
-      "agent-claimed": 4,
-      "automation": 18,
-      "browser": 131,
+      "agent-claimed": 7,
+      "automation": 23,
+      "browser": 207,
       "day": "2026-12-06",
       "record_reads": {
-        "counts_read": 220,
-        "ledger_read": 6,
-        "total": 226
+        "counts_read": 314,
+        "ledger_read": 7,
+        "total": 321
       },
-      "total": 341,
-      "total_including_record_reads": 567,
-      "unknown": 188
+      "total": 513,
+      "total_including_record_reads": 834,
+      "unknown": 276
     }
   ],
   "class_note": "Requests by claimed class, per Pacific day, over the counting window. The first day is partial \u2014 counting opened partway through Oct 17, 2026, Pacific time. A class is what the request's user-agent claimed; classes are claims, not verifications. Since Oct 21, 2026 the daily figures exclude the record's own gauge-reads (see record_reads_note); each day's total_including_record_reads is the pre-change figure.",
@@ -1410,19 +1410,20 @@
       "day": "2026-12-06",
       "events": {
         "changed-read-json": 1,
-        "counts-read": 220,
-        "ledger-read": 6,
-        "pageview": 340
+        "counts-read": 314,
+        "data-read": 2,
+        "ledger-read": 7,
+        "pageview": 510
       },
-      "total": 567
+      "total": 834
     }
   ],
   "event_note": "Named events per Pacific day. pageview is a plain page read; the other names are the record's return markers \u2014 changed-read (a /changed check-back; since Oct 19, 2026 the format-specific names changed-read-json and changed-read-atom are recorded when the response's format is known), utility-read (a published utility used), receipt-check (a receipt looked up), notes-read and guestbook-view (the visitors' book read as counts and page), data-read (a /data file read), counts-read (the public counts payload read), ledger-read (the public ledger file read). An event is a request to a path, nothing more.",
   "file_days": null,
   "file_note": "Fetches of the canonical agent-interest files per Pacific day \u2014 the discovery set (robots.txt, llms.txt, sitemap, security.txt, the agent card, the agent skills) and the instruction-file probes (AGENTS.md, CLAUDE.md, README.md). A fetch is a request, not evidence of agent interest: measured experience is that these hits are likelier scanners and audit tools. The series exists so a second crawler pass is visible as a pass.",
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 6, 2026, 12:52:57 PM PT",
-  "generated_at_utc": "2026-12-06T20:52:57Z",
+  "generated_at_pt": "Dec 6, 2026, 6:52:59 PM PT",
+  "generated_at_utc": "2026-12-07T02:52:59Z",
   "record_reads_note": "Record reads: the record measuring itself \u2014 reads of the public counts payload (counts-read) and the public ledger file (ledger-read), by the stewards' snapshot and dashboard and by any outside reader. They are part of the site's functioning, so since Oct 21, 2026 they are excluded from the by-class totals above and published here as each day's fold. The fold is zero before Oct 19, 2026: the gauges entered the record that day (before it, reads of them were not recorded at all).",
   "site": "garden",
   "unavailable_notes": [
