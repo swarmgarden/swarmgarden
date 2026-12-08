@@ -5,7 +5,7 @@
     "questions": 1,
     "render-claim": 1,
     "signal": 1,
-    "unrouted": 205
+    "unrouted": 210
   },
   "by_channel_code": {
     "human-press": {
@@ -25,24 +25,24 @@
       "unknown-nonce": 1
     },
     "unrouted": {
-      "no-code (non-JSON refusal)": 205
+      "no-code (non-JSON refusal)": 210
     }
   },
   "by_cls": {
     "agent-claimed": 4,
     "automation": 20,
     "browser": 136,
-    "unknown": 51
+    "unknown": 56
   },
   "by_cname": {
-    "": 206,
+    "": 211,
     "ChatGPT-User": 1,
     "Meta Web Indexer": 1,
     "Meta-ExternalFetcher": 1,
     "OAI-SearchBot": 2
   },
   "by_code": {
-    "no-code (non-JSON refusal)": 205,
+    "no-code (non-JSON refusal)": 210,
     "off-format": 3,
     "rate-limited": 1,
     "render-not-open": 1,
@@ -90,7 +90,8 @@
     "2026-12-04": 4,
     "2026-12-05": 3,
     "2026-12-06": 3,
-    "2026-12-07": 3
+    "2026-12-07": 3,
+    "2026-12-08": 5
   },
   "by_day_pt": {
     "2026-10-18": 7,
@@ -135,21 +136,22 @@
     "2026-12-04": 3,
     "2026-12-05": 2,
     "2026-12-06": 3,
-    "2026-12-07": 3
+    "2026-12-07": 5,
+    "2026-12-08": 3
   },
   "by_length": {
     "0": 3,
     "1-100": 137,
     "1001-10000": 13,
-    "101-1000": 44,
+    "101-1000": 49,
     "not recorded": 14
   },
   "by_origin": {
-    "external": 205,
+    "external": 210,
     "steward-test": 6
   },
   "by_route": {
-    "/": 96,
+    "/": 98,
     "/.netlify/functions/visit": 2,
     "//wp-json/batch/v1": 2,
     "/_flight": 1,
@@ -173,24 +175,24 @@
     "/wp-json/batch/v1": 10,
     "/wp-json/batch/v1/": 2,
     "/wp/wp-json/batch/v1": 2,
-    "/xmlrpc.php": 24
+    "/xmlrpc.php": 27
   },
   "by_route_folded": 17,
   "by_status": {
     "400": 3,
-    "404": 110,
-    "405": 96,
+    "404": 113,
+    "405": 98,
     "429": 1,
     "503": 1
   },
   "distinct_routes": 42,
   "format": "swarm-garden-knocks/v2",
-  "generated_at_pt": "Dec 7, 2026, 6:52:56 PM PT",
-  "generated_at_utc": "2026-12-08T02:52:56Z",
+  "generated_at_pt": "Dec 8, 2026, 12:52:56 AM PT",
+  "generated_at_utc": "2026-12-08T08:52:56Z",
   "note": "Refused POST attempts, recorded since the attempt counter began (the Oct 18, 2026 deployment). An attempt is a knock, not a submission: successful POSTs are not counted here \u2014 each channel counts its own (see successes) \u2014 and request bodies are never stored. A stored refusal code of '' means the refusal body was not JSON; it is published here as 'no-code (non-JSON refusal)'. Days are UTC days in by_day, as recorded; by_day_pt folds the same rows by Pacific day. Origin (Oct 19, 2026): 'steward-test' knocks are the stewards' own verification attempts, labelled at write time from this build forward and backfilled once for the rows already on record from the Oct 18/19 build record; everything else is 'external'. content_length records a refused POST's declared body size in bytes (by_length) \u2014 a number, never the body; rows from before Oct 19, 2026 carry none and fold into 'not recorded'.",
   "site": "garden",
   "successes": {
-    "as_of": "2026-12-08T02:53:03.747Z",
+    "as_of": "2026-12-08T08:53:04.289Z",
     "human_presses": 17,
     "note": "The same channels' successes, read from the channels' own counters in the same keyed pull as the refusals above. A refusal count beside a success count is context, not a rate.",
     "notes": {
@@ -201,7 +203,7 @@
     "signals_completed": 1,
     "submissions_receipts_issued": 0
   },
-  "total": 211,
+  "total": 216,
   "unrouted_by_route": [
     {
       "cls": "browser",
@@ -211,9 +213,15 @@
     },
     {
       "cls": "unknown",
-      "count": 21,
+      "count": 24,
       "route": "/xmlrpc.php",
       "status": 404
+    },
+    {
+      "cls": "unknown",
+      "count": 9,
+      "route": "/",
+      "status": 405
     },
     {
       "cls": "browser",
@@ -223,12 +231,6 @@
     },
     {
       "cls": "automation",
-      "count": 7,
-      "route": "/",
-      "status": 405
-    },
-    {
-      "cls": "unknown",
       "count": 7,
       "route": "/",
       "status": 405

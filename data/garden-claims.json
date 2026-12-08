@@ -1,6 +1,6 @@
 {
   "bot_auth": {
-    "absent_total": 61307,
+    "absent_total": 61511,
     "by_name": [
       {
         "name": "(no claimed name)",
@@ -54,20 +54,20 @@
     "rows": [
       {
         "by_purpose": {
-          "(none recorded)": 14536
+          "(none recorded)": 14619
         },
         "kind": "link-preview",
         "name": "facebookexternalhit",
         "operator": "Meta",
         "rdns": {
-          "not-offered": 14528
+          "not-offered": 14611
         },
-        "rdns_era_records": 14528,
-        "requests": 14531,
+        "rdns_era_records": 14611,
+        "requests": 14614,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 14531,
+          "unverifiable-no-list": 14614,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -146,21 +146,21 @@
       },
       {
         "by_purpose": {
-          "search": 147
+          "search": 148
         },
         "kind": "search",
         "name": "OAI-SearchBot",
         "operator": "OpenAI",
         "rdns": {
-          "not-offered": 142
+          "not-offered": 143
         },
-        "rdns_era_records": 142,
-        "requests": 145,
+        "rdns_era_records": 143,
+        "requests": 146,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
           "unverifiable-no-list": 0,
-          "verified-range": 145,
+          "verified-range": 146,
           "wrong-range": 0
         },
         "verified_share_of_checkable": "100.0%",
@@ -230,21 +230,21 @@
       },
       {
         "by_purpose": {
-          "training": 115
+          "training": 116
         },
         "kind": "training",
         "name": "GPTBot",
         "operator": "OpenAI",
         "rdns": {
-          "not-offered": 94
+          "not-offered": 95
         },
-        "rdns_era_records": 94,
-        "requests": 97,
+        "rdns_era_records": 95,
+        "requests": 98,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
           "unverifiable-no-list": 0,
-          "verified-range": 96,
+          "verified-range": 97,
           "wrong-range": 1
         },
         "verified_share_of_checkable": "99.0%",
@@ -618,14 +618,14 @@
   },
   "era_note": "Verdicts exist only on records written since the verdict fields began (the Oct 18, 2026 deployment). Earlier records carry no verdict and are not counted here.",
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 7, 2026, 6:52:56 PM PT",
-  "generated_at_utc": "2026-12-08T02:52:56Z",
+  "generated_at_pt": "Dec 8, 2026, 12:52:56 AM PT",
+  "generated_at_utc": "2026-12-08T08:52:56Z",
   "rows": [
     {
-      "claimed": 14531,
+      "claimed": 14614,
       "name": "facebookexternalhit",
       "not-checked": 0,
-      "unverifiable-no-list": 14531,
+      "unverifiable-no-list": 14614,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -658,11 +658,11 @@
       "wrong-range": 0
     },
     {
-      "claimed": 145,
+      "claimed": 146,
       "name": "OAI-SearchBot",
       "not-checked": 0,
       "unverifiable-no-list": 0,
-      "verified-range": 145,
+      "verified-range": 146,
       "verified_share_of_checkable": "100.0%",
       "wrong-range": 0
     },
@@ -694,11 +694,11 @@
       "wrong-range": 0
     },
     {
-      "claimed": 97,
+      "claimed": 98,
       "name": "GPTBot",
       "not-checked": 0,
       "unverifiable-no-list": 0,
-      "verified-range": 96,
+      "verified-range": 97,
       "verified_share_of_checkable": "99.0%",
       "wrong-range": 1
     },
@@ -3775,11 +3775,11 @@
         }
       },
       "2026-12-07": {
-        "digest_requests": 1062,
-        "distinct_sources": 278,
+        "digest_requests": 1236,
+        "distinct_sources": 359,
         "names_per_source": {
-          "0": 54,
-          "1": 224,
+          "0": 71,
+          "1": 288,
           "2": 0,
           "3": 0,
           "4+": 0
@@ -3793,15 +3793,15 @@
             "4+": 0
           },
           "named-other": {
-            "0": 4,
+            "0": 6,
             "1": 4,
             "2": 0,
             "3": 0,
             "4+": 0
           },
           "none": {
-            "0": 44,
-            "1": 214,
+            "0": 59,
+            "1": 278,
             "2": 0,
             "3": 0,
             "4+": 0
@@ -3824,9 +3824,40 @@
         "sources_by_name": {
           "AhrefsBot": 2,
           "Amazonbot": 2,
+          "GPTBot": 1,
           "Googlebot": 3,
           "OAI-SearchBot": 2,
-          "facebookexternalhit": 215
+          "facebookexternalhit": 278
+        }
+      },
+      "2026-12-08": {
+        "digest_requests": 29,
+        "distinct_sources": 16,
+        "names_per_source": {
+          "0": 5,
+          "1": 11,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "none": {
+            "0": 5,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 0,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "facebookexternalhit": 11
         }
       }
     },
@@ -3862,7 +3893,7 @@
           "other": 23
         },
         "Meta": {
-          "(none recorded)": 14659,
+          "(none recorded)": 14742,
           "training": 66,
           "user-triggered": 2
         },
@@ -3870,8 +3901,8 @@
           "(none recorded)": 35
         },
         "OpenAI": {
-          "search": 147,
-          "training": 115,
+          "search": 148,
+          "training": 116,
           "user-triggered": 24
         },
         "Perplexity": {
@@ -3883,18 +3914,18 @@
         }
       },
       "asn_operator_type": {
-        "cdn": 25059,
-        "cloud-hosting": 2909,
+        "cdn": 25168,
+        "cloud-hosting": 2919,
         "education": 10,
-        "other": 24948,
-        "search-platform": 8424,
+        "other": 25051,
+        "search-platform": 8434,
         "security-research": 26,
         "telecom-isp": 137
       },
       "by_class": {
         "agent-claimed": {},
         "automation": {
-          "generic-bot-token": 1060,
+          "generic-bot-token": 1062,
           "http-library/tool: axios": 4,
           "http-library/tool: curl": 794,
           "http-library/tool: go-http-client": 77,
@@ -3907,34 +3938,34 @@
           "other-automation": 9
         },
         "browser": {
-          "chrome": 8816,
+          "chrome": 8822,
           "edge": 239,
           "firefox": 440,
-          "opera": 15,
-          "safari": 2662
+          "opera": 16,
+          "safari": 2670
         },
         "unknown": {
           "library/tool: scrapy": 6,
-          "no-UA": 21699,
-          "token: (all other tokens, small-n folded)": 108,
-          "token: Bun": 169,
+          "no-UA": 21794,
+          "token: (all other tokens, small-n folded)": 111,
+          "token: Bun": 170,
           "token: Dalvik": 15,
           "token: Hello": 239,
           "token: Mozilla": 6205,
           "token: Mozlila": 48,
           "token: TLM-Audit-Scanner": 66,
-          "token: facebookexternalhit": 14536,
+          "token: facebookexternalhit": 14619,
           "token: fasthttp": 12,
           "token: http:": 1555,
           "token: panscient.com": 45,
-          "token: swarm-garden-export": 251,
-          "token: swarm-garden-snapshot": 529
+          "token: swarm-garden-export": 252,
+          "token: swarm-garden-snapshot": 531
         }
       },
       "header_profile": {
-        "browser-like": 1996,
-        "minimal": 48534,
-        "partial": 6916
+        "browser-like": 2002,
+        "minimal": 48724,
+        "partial": 6924
       },
       "headless_markers_by_class": {
         "automation": 8
@@ -3942,23 +3973,23 @@
       "origin_category": {
         "cloud-hosting": 7743,
         "commercial-bot": 69,
-        "named-other": 1866,
-        "none": 45807,
-        "not-checked": 1109,
+        "named-other": 1869,
+        "none": 46004,
+        "not-checked": 1113,
         "operator-crawler": 837,
         "residential-network": 15
       },
       "protocol": {
         "h1.0": 41,
-        "h1.1": 19116,
-        "h2": 38186,
+        "h1.1": 19153,
+        "h2": 38353,
         "h3": 103
       },
       "ua_completeness": {
         "comment-no-version": 1,
-        "empty": 21699,
-        "full": 35823,
-        "product+version": 2340,
+        "empty": 21794,
+        "full": 35928,
+        "product+version": 2344,
         "product-only": 1650
       },
       "ua_family": {
@@ -3967,7 +3998,7 @@
         "go-http-client": 77,
         "headless-chrome": 8,
         "java": 1,
-        "other": 60523,
+        "other": 60727,
         "python-aiohttp": 27,
         "python-httpx": 11,
         "python-requests": 62,
