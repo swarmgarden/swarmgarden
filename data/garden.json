@@ -14,29 +14,29 @@
       {
         "label": "agent-claimed",
         "note": "a claim \u2014 the request's user-agent announced it; not a verification",
-        "value": 731
+        "value": 734
       },
       {
         "label": "browser",
         "note": "",
-        "value": 12377
+        "value": 12403
       },
       {
         "label": "automation",
         "note": "",
-        "value": 3199
+        "value": 3203
       },
       {
         "label": "unknown",
         "note": "",
-        "value": 46970
+        "value": 47168
       }
     ],
     "by_status": [
       {
         "label": "Responses with status 200",
         "note": "",
-        "value": 47822
+        "value": 48022
       },
       {
         "label": "Responses with status 404",
@@ -46,7 +46,7 @@
       {
         "label": "Responses with status 307",
         "note": "",
-        "value": 1595
+        "value": 1600
       },
       {
         "label": "Responses with status 301",
@@ -74,7 +74,7 @@
         "value": 2
       }
     ],
-    "fetches_including_record_reads": 61607,
+    "fetches_including_record_reads": 61807,
     "record_reads": null,
     "rows": [
       {
@@ -90,12 +90,12 @@
       {
         "label": "Redirect responses",
         "note": "Responses with a 3xx status \u2014 the platform's canonicalization redirects and moved addresses. Counted, and never folded into the fetch total.",
-        "value": 1670
+        "value": 1675
       },
       {
         "label": "All requests recorded",
         "note": "Every request recorded at the edge in the window \u2014 fetches plus redirect responses.",
-        "value": 63277
+        "value": 63482
       },
       {
         "label": "Verified agent arrivals on record",
@@ -120,8 +120,8 @@
     ]
   },
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 9, 2026, 6:53:01 PM PT",
-  "generated_at_utc": "2026-12-10T02:53:01Z",
+  "generated_at_pt": "Dec 10, 2026, 12:52:58 AM PT",
+  "generated_at_utc": "2026-12-10T08:52:58Z",
   "licence": "CC BY 4.0 \u2014 republish freely with attribution to the Swarm Garden record; keep each figure's counting window and as-of time attached to it.",
   "networks": {
     "basis": "Every request recorded for this site over the counting window \u2014 HTTP fetches and redirect responses alike \u2014 grouped by the network fields written on each record, from this run's dataset pull: the same basis as the countries part.",
@@ -133,13 +133,13 @@
         "asn": "13335",
         "network": "Cloudflare, Inc.",
         "organization": "Cloudflare, Inc.",
-        "requests": 25839
+        "requests": 25941
       },
       {
         "asn": "32934",
         "network": "Meta Platforms Ireland Limited",
         "organization": "Meta Platforms Ireland Limited",
-        "requests": 15318
+        "requests": 15396
       },
       {
         "asn": "396982",
@@ -157,19 +157,19 @@
         "asn": "14061",
         "network": "DigitalOcean, LLC",
         "organization": "DigitalOcean, LLC",
-        "requests": 1220
+        "requests": 1226
       },
       {
         "asn": "132203",
         "network": "6 COLLYER QUAY",
         "organization": "6 COLLYER QUAY",
-        "requests": 1084
+        "requests": 1088
       },
       {
         "asn": "15169",
         "network": "Google LLC",
         "organization": "Google LLC",
-        "requests": 799
+        "requests": 800
       },
       {
         "asn": "218785",
@@ -181,7 +181,7 @@
         "asn": "132203",
         "network": "16 COLLYER QUAY # 18-29 INCOME AT RAFFLES",
         "organization": "16 COLLYER QUAY # 18-29 INCOME AT RAFFLES",
-        "requests": 395
+        "requests": 398
       },
       {
         "asn": "132203",
@@ -199,13 +199,13 @@
         "asn": "14618",
         "network": "Amazon Data Services Northern Virginia",
         "organization": "Amazon Data Services Northern Virginia",
-        "requests": 271
+        "requests": 272
       },
       {
         "asn": "8075",
         "network": "Microsoft Limited",
         "organization": "Microsoft Limited",
-        "requests": 256
+        "requests": 258
       },
       {
         "asn": "396982",
@@ -217,7 +217,7 @@
         "asn": "14618",
         "network": "Amazon Technologies Inc.",
         "organization": "Amazon Technologies Inc.",
-        "requests": 220
+        "requests": 221
       },
       {
         "asn": "714",
@@ -271,7 +271,7 @@
         "asn": "8075",
         "network": "Microsoft Corporation",
         "organization": "Microsoft Corporation",
-        "requests": 108
+        "requests": 112
       },
       {
         "asn": "197170",
@@ -304,6 +304,12 @@
         "requests": 81
       },
       {
+        "asn": "16276",
+        "network": "OVH Hosting, Inc.",
+        "organization": "OVH Hosting, Inc.",
+        "requests": 79
+      },
+      {
         "asn": "132203",
         "network": "ACEVILLE PTE.LTD.",
         "organization": "ACEVILLE PTE.LTD.",
@@ -319,12 +325,6 @@
         "asn": "45102",
         "network": "Alibaba Cloud - US",
         "organization": "Alibaba Cloud - US",
-        "requests": 78
-      },
-      {
-        "asn": "16276",
-        "network": "OVH Hosting, Inc.",
-        "organization": "OVH Hosting, Inc.",
         "requests": 78
       },
       {
@@ -1361,39 +1361,39 @@
       }
     ],
     "suppression": {
-      "folded_networks": 704,
-      "folded_requests": 1051,
+      "folded_networks": 705,
+      "folded_requests": 1052,
       "rule": "Networks with fewer than 5 requests in the window are folded into a single remainder. The number of networks folded and their combined requests are printed here; no folded network is named.",
       "threshold": 5
     },
-    "window_total": 63278
+    "window_total": 63482
   },
   "pull_status": "ok",
   "referrers": {
     "basis": "Every request recorded for this site over the counting window \u2014 HTTP fetches and redirect responses alike \u2014 counted by the site's own keyed stats at this run's pull. The countries file reads the same window and record set from the dataset grouping in the same run, so the two totals can differ by the requests that land between the pulls.",
     "era_note": "Publication of these aggregates begins Oct 19, 2026. No referer is recorded on the Garden's Oct 17, 2026 records (the counting window's first 163 requests); recorded referers run from Oct 18, 2026.",
-    "no_referer_recorded": 59816,
+    "no_referer_recorded": 60012,
     "note": "The referer is a claim sent by the browser. It is often absent or stripped \u2014 social apps and in-app browsers frequently send none, or only a generic shim host \u2014 so platform figures are a LOWER BOUND. 'No referer recorded' is the honest name for the empty bucket (never 'direct'): the window total minus the grouped hosts, also absorbing the rare unparseable referer. Federated hosts \u2014 Mastodon instances and the like \u2014 are deliberately not grouped into a platform: each prints as its own host. Grouping is a reading aid, never a replacement for the record: the raw host is printed beside every grouped name. Only hosts publish \u2014 never a full referer value, path, or query.",
     "rows": [
       {
         "hosts": [
           {
             "host": "swarmgarden.com",
-            "requests": 2015
+            "requests": 2019
           }
         ],
         "name": "swarmgarden.com",
-        "requests": 2015
+        "requests": 2019
       },
       {
         "hosts": [
           {
             "host": "www.swarmgarden.com",
-            "requests": 942
+            "requests": 947
           }
         ],
         "name": "www.swarmgarden.com",
-        "requests": 942
+        "requests": 947
       },
       {
         "hosts": [
@@ -1464,7 +1464,7 @@
       "rule": "Referrer groups with fewer than 5 requests in the window are folded into a single remainder. The numbers of groups and hosts folded and their combined requests are printed here; no folded group or host is named. The account's workers.dev staging hostname also drops into this remainder, unnamed, whenever it appears \u2014 it never publishes.",
       "threshold": 5
     },
-    "window_total": 63277
+    "window_total": 63482
   },
   "site": "garden",
   "site_label": "Garden \u2014 swarmgarden.com",
