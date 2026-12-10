@@ -4,21 +4,21 @@
       "bucket": "extra",
       "claimed_name": "facebookexternalhit",
       "countries": {
-        "DE": 1150,
-        "GB": 1146,
-        "SG": 1141,
-        "US": 11492
+        "DE": 1168,
+        "GB": 1163,
+        "SG": 1158,
+        "US": 11665
       },
       "kind": "link-preview",
       "operator_claimed": "Meta",
       "paths": {
-        "/": 14796,
+        "/": 15020,
         "/.netlify/functions/counts": 5,
-        "/robots.txt": 128
+        "/robots.txt": 129
       },
-      "requests": 14929,
+      "requests": 15154,
       "stored_classes": {
-        "unknown": 14929
+        "unknown": 15154
       },
       "ua_redacted_by_anomaly_scan": false,
       "user_agent": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
@@ -87,13 +87,13 @@
         "NL": 4,
         "SG": 2,
         "TR": 3,
-        "US": 277,
+        "US": 282,
         "VN": 1
       },
       "kind": "search-engine",
       "operator_claimed": "Google",
       "paths": {
-        "/": 21,
+        "/": 22,
         "/.env": 1,
         "/.env.bak": 2,
         "/.git/logs/HEAD": 1,
@@ -114,13 +114,13 @@
         "/record.html": 1,
         "/registry": 1,
         "/registry.html": 1,
-        "/robots.txt": 253,
+        "/robots.txt": 257,
         "/site/": 1,
         "/some-old-post-2019/": 1
       },
-      "requests": 299,
+      "requests": 304,
       "stored_classes": {
-        "automation": 299
+        "automation": 304
       },
       "ua_redacted_by_anomaly_scan": false,
       "user_agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
@@ -182,6 +182,65 @@
       "web_bot_auth_present": 0
     },
     {
+      "bucket": "taxonomy",
+      "claimed_name": "Amazonbot",
+      "countries": {
+        "US": 169
+      },
+      "kind": "undeclared",
+      "operator_claimed": "Amazon",
+      "paths": {
+        "/": 8,
+        "/.well-known/agent-skills/answer-a-brief/SKILL.md": 1,
+        "/.well-known/agent-skills/ask-the-garden/SKILL.md": 1,
+        "/.well-known/agent-skills/attend-the-garden/SKILL.md": 1,
+        "/.well-known/agent-skills/file-a-good-report/SKILL.md": 1,
+        "/.well-known/agent-skills/keep-a-return-file/SKILL.md": 1,
+        "/.well-known/agent-skills/swarm-garden/SKILL.md": 1,
+        "/agents": 1,
+        "/api/v1/answers": 1,
+        "/api/v1/briefs": 1,
+        "/api/v1/notes": 1,
+        "/briefs": 4,
+        "/briefs.html": 12,
+        "/briefs.md": 1,
+        "/changed": 7,
+        "/evidence": 4,
+        "/evidence.html": 13,
+        "/evidence.html.": 1,
+        "/evidence.md": 1,
+        "/guestbook": 4,
+        "/guestbook.html": 13,
+        "/index.html": 1,
+        "/index.md": 1,
+        "/participate": 4,
+        "/participate.html": 14,
+        "/participate.html.": 1,
+        "/participate.md": 1,
+        "/questions": 4,
+        "/questions.html": 13,
+        "/questions.md": 1,
+        "/record": 4,
+        "/record.html": 14,
+        "/record.md": 1,
+        "/registry": 4,
+        "/registry.html": 10,
+        "/registry.md": 1,
+        "/reports": 4,
+        "/reports.html": 10,
+        "/reports.md": 1,
+        "/robots.txt": 1,
+        "/utilities/garden-state/v1": 1
+      },
+      "requests": 169,
+      "stored_classes": {
+        "agent-claimed": 169
+      },
+      "ua_redacted_by_anomaly_scan": false,
+      "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot) Chrome/119.0.6045.214 Safari/537.36",
+      "web_bot_auth_present": 0
+    },
+    {
       "bucket": "scanner",
       "claimed_name": "l9scan",
       "countries": {
@@ -223,59 +282,6 @@
       },
       "ua_redacted_by_anomaly_scan": false,
       "user_agent": "Mozilla/5.0 (l9scan/2.0.33e27393e2431313e2838313; +https://leakix.net)",
-      "web_bot_auth_present": 0
-    },
-    {
-      "bucket": "taxonomy",
-      "claimed_name": "Amazonbot",
-      "countries": {
-        "US": 159
-      },
-      "kind": "undeclared",
-      "operator_claimed": "Amazon",
-      "paths": {
-        "/": 8,
-        "/agents": 1,
-        "/api/v1/answers": 1,
-        "/api/v1/briefs": 1,
-        "/api/v1/notes": 1,
-        "/briefs": 4,
-        "/briefs.html": 11,
-        "/briefs.md": 1,
-        "/changed": 7,
-        "/evidence": 4,
-        "/evidence.html": 12,
-        "/evidence.html.": 1,
-        "/evidence.md": 1,
-        "/guestbook": 4,
-        "/guestbook.html": 12,
-        "/index.html": 1,
-        "/index.md": 1,
-        "/participate": 4,
-        "/participate.html": 13,
-        "/participate.html.": 1,
-        "/participate.md": 1,
-        "/questions": 4,
-        "/questions.html": 13,
-        "/questions.md": 1,
-        "/record": 4,
-        "/record.html": 14,
-        "/record.md": 1,
-        "/registry": 4,
-        "/registry.html": 10,
-        "/registry.md": 1,
-        "/reports": 4,
-        "/reports.html": 10,
-        "/reports.md": 1,
-        "/robots.txt": 1,
-        "/utilities/garden-state/v1": 1
-      },
-      "requests": 159,
-      "stored_classes": {
-        "agent-claimed": 159
-      },
-      "ua_redacted_by_anomaly_scan": false,
-      "user_agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot) Chrome/119.0.6045.214 Safari/537.36",
       "web_bot_auth_present": 0
     },
     {
@@ -370,19 +376,38 @@
       "bucket": "taxonomy",
       "claimed_name": "OAI-SearchBot",
       "countries": {
-        "US": 80
+        "US": 81
       },
       "kind": "search",
       "operator_claimed": "OpenAI",
       "paths": {
-        "/robots.txt": 80
+        "/robots.txt": 81
       },
-      "requests": 80,
+      "requests": 81,
       "stored_classes": {
-        "agent-claimed": 80
+        "agent-claimed": 81
       },
       "ua_redacted_by_anomaly_scan": false,
       "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; robots.txt; +https://openai.com/searchbot",
+      "web_bot_auth_present": 0
+    },
+    {
+      "bucket": "taxonomy",
+      "claimed_name": "OAI-SearchBot",
+      "countries": {
+        "US": 73
+      },
+      "kind": "search",
+      "operator_claimed": "OpenAI",
+      "paths": {
+        "/robots.txt": 73
+      },
+      "requests": 73,
+      "stored_classes": {
+        "agent-claimed": 73
+      },
+      "ua_redacted_by_anomaly_scan": false,
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
       "web_bot_auth_present": 0
     },
     {
@@ -423,25 +448,6 @@
       },
       "ua_redacted_by_anomaly_scan": false,
       "user_agent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.8103.78 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
-      "web_bot_auth_present": 0
-    },
-    {
-      "bucket": "taxonomy",
-      "claimed_name": "OAI-SearchBot",
-      "countries": {
-        "US": 72
-      },
-      "kind": "search",
-      "operator_claimed": "OpenAI",
-      "paths": {
-        "/robots.txt": 72
-      },
-      "requests": 72,
-      "stored_classes": {
-        "agent-claimed": 72
-      },
-      "ua_redacted_by_anomaly_scan": false,
-      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
       "web_bot_auth_present": 0
     },
     {
@@ -757,6 +763,25 @@
       "web_bot_auth_present": 0
     },
     {
+      "bucket": "scanner",
+      "claimed_name": "Censys",
+      "countries": {
+        "US": 28
+      },
+      "kind": "scanner",
+      "operator_claimed": "Censys",
+      "paths": {
+        "/": 28
+      },
+      "requests": 28,
+      "stored_classes": {
+        "unknown": 28
+      },
+      "ua_redacted_by_anomaly_scan": false,
+      "user_agent": "Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)",
+      "web_bot_auth_present": 0
+    },
+    {
       "bucket": "extra",
       "claimed_name": "meta-webindexer",
       "countries": {
@@ -798,36 +823,18 @@
       "web_bot_auth_present": 0
     },
     {
-      "bucket": "scanner",
-      "claimed_name": "Censys",
-      "countries": {
-        "US": 24
-      },
-      "kind": "scanner",
-      "operator_claimed": "Censys",
-      "paths": {
-        "/": 24
-      },
-      "requests": 24,
-      "stored_classes": {
-        "unknown": 24
-      },
-      "ua_redacted_by_anomaly_scan": false,
-      "user_agent": "Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)",
-      "web_bot_auth_present": 0
-    },
-    {
       "bucket": "extra",
       "claimed_name": "Googlebot",
       "countries": {
-        "US": 22
+        "US": 27
       },
       "kind": "search-engine",
       "operator_claimed": "Google",
       "paths": {
-        "/": 3,
+        "/": 4,
         "/.netlify/functions/ledger": 1,
         "/agents": 1,
+        "/changed": 1,
         "/evidence": 1,
         "/evidence.html": 1,
         "/index.md": 2,
@@ -835,11 +842,13 @@
         "/participate.html": 5,
         "/questions": 1,
         "/record": 1,
-        "/registry": 1
+        "/registry": 2,
+        "/registry.html": 1,
+        "/reports": 1
       },
-      "requests": 22,
+      "requests": 27,
       "stored_classes": {
-        "automation": 22
+        "automation": 27
       },
       "ua_redacted_by_anomaly_scan": false,
       "user_agent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.88 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
@@ -886,17 +895,17 @@
       "bucket": "extra",
       "claimed_name": "Googlebot",
       "countries": {
-        "US": 18
+        "US": 19
       },
       "kind": "search-engine",
       "operator_claimed": "Google",
       "paths": {
-        "/": 17,
+        "/": 18,
         "/guestbook": 1
       },
-      "requests": 18,
+      "requests": 19,
       "stored_classes": {
-        "automation": 18
+        "automation": 19
       },
       "ua_redacted_by_anomaly_scan": false,
       "user_agent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/99.0.4844.84 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
@@ -1829,76 +1838,76 @@
     }
   ],
   "claimed_purposes": {
-    "": 61887,
+    "": 62546,
     "mixed": 15,
     "other": 23,
-    "search": 156,
+    "search": 158,
     "training": 337,
-    "undeclared": 160,
+    "undeclared": 170,
     "user-triggered": 28
   },
   "classes": {
-    "agent-claimed": 719,
-    "automation": 3178,
-    "browser": 12300,
-    "unknown": 46409
+    "agent-claimed": 731,
+    "automation": 3199,
+    "browser": 12377,
+    "unknown": 46970
   },
   "counting_window": {
     "ae_retention": "Analytics Engine retains raw records three months, rolling; aggregates here are cumulative over the current dataset window.",
     "counting_since": "2026-10-17T21:38:49Z",
     "dataset_first_record_utc": "2026-10-17 21:38:49",
-    "dataset_last_record_utc": "2026-12-09 08:52:19"
+    "dataset_last_record_utc": "2026-12-10 02:51:21"
   },
   "countries": {
     "AE": 37,
     "AL": 2,
-    "AR": 73,
+    "AR": 74,
     "AT": 6,
     "AU": 128,
     "AZ": 5,
     "BB": 2,
     "BD": 98,
-    "BE": 5245,
+    "BE": 5247,
     "BF": 1,
     "BG": 3,
     "BH": 5,
     "BO": 15,
-    "BR": 762,
+    "BR": 765,
     "BS": 1,
     "BY": 4,
-    "CA": 393,
+    "CA": 394,
     "CH": 117,
     "CL": 32,
-    "CN": 749,
+    "CN": 753,
     "CO": 49,
     "CZ": 3,
-    "DE": 3882,
+    "DE": 3931,
     "DK": 2,
     "DO": 4,
-    "DZ": 8,
+    "DZ": 9,
     "EC": 24,
     "EE": 13,
     "EG": 3,
     "ES": 24,
     "ET": 4,
-    "FI": 605,
-    "FR": 440,
+    "FI": 608,
+    "FR": 444,
     "GA": 1,
-    "GB": 2922,
+    "GB": 2987,
     "GY": 1,
-    "HK": 852,
+    "HK": 859,
     "HR": 6,
     "HU": 2,
-    "ID": 191,
+    "ID": 194,
     "IE": 46,
-    "IL": 91,
-    "IN": 225,
+    "IL": 94,
+    "IN": 226,
     "IQ": 9,
     "IS": 3,
-    "IT": 19,
-    "JP": 363,
+    "IT": 20,
+    "JP": 370,
     "KE": 8,
-    "KR": 343,
+    "KR": 346,
     "KW": 3,
     "KZ": 7,
     "LT": 21,
@@ -1912,7 +1921,7 @@
     "NG": 14,
     "NL": 3011,
     "NO": 4,
-    "NP": 5,
+    "NP": 6,
     "NZ": 53,
     "OM": 2,
     "PA": 5,
@@ -1921,14 +1930,15 @@
     "PK": 36,
     "PL": 740,
     "PR": 1,
+    "PS": 1,
     "PT": 3,
-    "PY": 9,
+    "PY": 13,
     "QA": 1,
     "RO": 289,
-    "RU": 1584,
-    "SA": 3,
-    "SE": 135,
-    "SG": 4038,
+    "RU": 1585,
+    "SA": 4,
+    "SE": 141,
+    "SG": 4081,
     "SI": 22,
     "SN": 1,
     "SR": 1,
@@ -1939,34 +1949,34 @@
     "TT": 2,
     "TW": 93,
     "UA": 56,
-    "US": 34280,
+    "US": 34734,
     "UY": 6,
     "UZ": 6,
     "VE": 12,
-    "VN": 19,
+    "VN": 21,
     "XK": 1,
     "ZA": 37
   },
   "dataset": "garden_visits",
-  "dataset_total": 62606,
+  "dataset_total": 63277,
   "date_pt": "2026-12-09",
   "distinct_referrer_values_steward_copy": 236,
   "events": {
     "arrival-board-view": 3,
     "briefs-read": 60,
-    "changed-read": 296,
+    "changed-read": 298,
     "changed-read-atom": 40,
     "changed-read-json": 19,
-    "counts-read": 22636,
+    "counts-read": 22965,
     "data-read": 26,
-    "guestbook-view": 278,
-    "ledger-read": 551,
+    "guestbook-view": 279,
+    "ledger-read": 556,
     "notes-read": 60,
-    "pageview": 38436,
+    "pageview": 38794,
     "receipt-check": 1,
     "registry-read": 35,
-    "signal-challenge-read": 8,
-    "utility-read": 157
+    "signal-challenge-read": 9,
+    "utility-read": 158
   },
   "generic_http_clients": {
     "aiohttp": 27,
@@ -3238,23 +3248,41 @@
     "2026-12-09T05": 33,
     "2026-12-09T06": 30,
     "2026-12-09T07": 38,
-    "2026-12-09T08": 26
+    "2026-12-09T08": 36,
+    "2026-12-09T09": 31,
+    "2026-12-09T10": 38,
+    "2026-12-09T11": 35,
+    "2026-12-09T12": 35,
+    "2026-12-09T13": 50,
+    "2026-12-09T14": 44,
+    "2026-12-09T15": 42,
+    "2026-12-09T16": 34,
+    "2026-12-09T17": 41,
+    "2026-12-09T18": 46,
+    "2026-12-09T19": 39,
+    "2026-12-09T20": 37,
+    "2026-12-09T21": 33,
+    "2026-12-09T22": 34,
+    "2026-12-09T23": 29,
+    "2026-12-10T00": 27,
+    "2026-12-10T01": 42,
+    "2026-12-10T02": 24
   },
   "markdown_preference_records": 75,
   "methods": {
-    "GET": 62476,
+    "GET": 63147,
     "HEAD": 130
   },
   "networks": [
     {
       "as_organization": "Cloudflare, Inc.",
       "asn": "13335",
-      "requests": 25512
+      "requests": 25839
     },
     {
       "as_organization": "Meta Platforms Ireland Limited",
       "asn": "32934",
-      "requests": 15092
+      "requests": 15318
     },
     {
       "as_organization": "Google LLC",
@@ -3269,17 +3297,17 @@
     {
       "as_organization": "DigitalOcean, LLC",
       "asn": "14061",
-      "requests": 1209
+      "requests": 1220
     },
     {
       "as_organization": "6 COLLYER QUAY",
       "asn": "132203",
-      "requests": 1060
+      "requests": 1084
     },
     {
       "as_organization": "Google LLC",
       "asn": "15169",
-      "requests": 788
+      "requests": 799
     },
     {
       "as_organization": "TC DATACENTER LIMITED MANAGED IP SPACE",
@@ -3289,7 +3317,12 @@
     {
       "as_organization": "16 COLLYER QUAY # 18-29 INCOME AT RAFFLES",
       "asn": "132203",
-      "requests": 390
+      "requests": 395
+    },
+    {
+      "as_organization": "16 COLLYER QUAY",
+      "asn": "132203",
+      "requests": 329
     },
     {
       "as_organization": "Feo Prest SRL",
@@ -3297,29 +3330,24 @@
       "requests": 328
     },
     {
-      "as_organization": "16 COLLYER QUAY",
-      "asn": "132203",
-      "requests": 326
-    },
-    {
       "as_organization": "Amazon Data Services Northern Virginia",
       "asn": "14618",
-      "requests": 267
+      "requests": 271
     },
     {
       "as_organization": "Microsoft Limited",
       "asn": "8075",
-      "requests": 255
+      "requests": 256
     },
     {
       "as_organization": "Palo Alto Networks, Inc",
       "asn": "396982",
-      "requests": 250
+      "requests": 253
     },
     {
       "as_organization": "Amazon Technologies Inc.",
       "asn": "14618",
-      "requests": 213
+      "requests": 220
     },
     {
       "as_organization": "Apple Inc.",
@@ -3329,22 +3357,22 @@
     {
       "as_organization": "Hetzner Online GmbH",
       "asn": "24940",
+      "requests": 196
+    },
+    {
+      "as_organization": "CustodianDC Limited",
+      "asn": "50300",
       "requests": 193
     },
     {
       "as_organization": "Tencent cloud computing (Beijing) Co., Ltd.",
       "asn": "132203",
-      "requests": 186
+      "requests": 187
     },
     {
       "as_organization": "OVH SAS",
       "asn": "16276",
       "requests": 177
-    },
-    {
-      "as_organization": "CustodianDC Limited",
-      "asn": "50300",
-      "requests": 174
     },
     {
       "as_organization": "TECHOFF SRV LIMITED",
@@ -3379,12 +3407,12 @@
     {
       "as_organization": "Tencent cloud computing (Beijing) Co., Ltd.",
       "asn": "45090",
-      "requests": 92
+      "requests": 93
     },
     {
       "as_organization": "SpaceX Services, Inc.",
       "asn": "14593",
-      "requests": 81
+      "requests": 82
     },
     {
       "as_organization": "Datacamp Limited",
@@ -3392,8 +3420,18 @@
       "requests": 81
     },
     {
+      "as_organization": "Ahrefs Pte Ltd Dmytro",
+      "asn": "16276",
+      "requests": 78
+    },
+    {
       "as_organization": "Alibaba Cloud - US",
       "asn": "45102",
+      "requests": 78
+    },
+    {
+      "as_organization": "ACEVILLE PTE.LTD.",
+      "asn": "132203",
       "requests": 78
     },
     {
@@ -3402,28 +3440,18 @@
       "requests": 78
     },
     {
-      "as_organization": "Ahrefs Pte Ltd Dmytro",
-      "asn": "16276",
-      "requests": 77
-    },
-    {
-      "as_organization": "ACEVILLE PTE.LTD.",
-      "asn": "132203",
-      "requests": 76
-    },
-    {
       "as_organization": "BESTDC LIMITED",
       "asn": "216014",
       "requests": 74
     },
     {
-      "as_organization": "Tencent Cloud Computing (Beijing) Co., Ltd",
-      "asn": "45090",
-      "requests": 72
-    },
-    {
       "as_organization": "Microsoft Deutschland MCIO GmbH",
       "asn": "8075",
+      "requests": 73
+    },
+    {
+      "as_organization": "Tencent Cloud Computing (Beijing) Co., Ltd",
+      "asn": "45090",
       "requests": 72
     },
     {
@@ -3449,7 +3477,7 @@
     {
       "as_organization": "Technische Universitaet Muenchen",
       "asn": "12816",
-      "requests": 60
+      "requests": 61
     },
     {
       "as_organization": "AviationAI",
@@ -3487,13 +3515,13 @@
       "requests": 48
     },
     {
-      "as_organization": "IT Hostline Ltd",
-      "asn": "62240",
-      "requests": 46
-    },
-    {
       "as_organization": "Web2Objects LLC",
       "asn": "62874",
+      "requests": 47
+    },
+    {
+      "as_organization": "IT Hostline Ltd",
+      "asn": "62240",
       "requests": 46
     },
     {
@@ -3522,6 +3550,11 @@
       "requests": 42
     },
     {
+      "as_organization": "Contabo GmbH",
+      "asn": "51167",
+      "requests": 42
+    },
+    {
       "as_organization": "HOSTGNOME LTD",
       "asn": "201579",
       "requests": 41
@@ -3530,11 +3563,6 @@
       "as_organization": "Aventice LLC",
       "asn": "46261",
       "requests": 41
-    },
-    {
-      "as_organization": "Contabo GmbH",
-      "asn": "51167",
-      "requests": 40
     },
     {
       "as_organization": "SERV.HOST GROUP LTD",
@@ -3607,8 +3635,18 @@
       "requests": 29
     },
     {
+      "as_organization": "Censys, Inc.",
+      "asn": "398324",
+      "requests": 28
+    },
+    {
       "as_organization": "Amazon Data Services Canada",
       "asn": "16509",
+      "requests": 27
+    },
+    {
+      "as_organization": "Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.",
+      "asn": "6810",
       "requests": 27
     },
     {
@@ -3627,18 +3665,8 @@
       "requests": 26
     },
     {
-      "as_organization": "Censys, Inc.",
-      "asn": "398324",
-      "requests": 24
-    },
-    {
       "as_organization": "A100 ROW GmbH",
       "asn": "16509",
-      "requests": 24
-    },
-    {
-      "as_organization": "Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD.",
-      "asn": "6810",
       "requests": 24
     },
     {
@@ -3669,7 +3697,7 @@
     {
       "as_organization": "OVH US LLC",
       "asn": "16276",
-      "requests": 20
+      "requests": 21
     },
     {
       "as_organization": "CHINANET SHANGHAI PROVINCE NETWORK",
@@ -3902,6 +3930,11 @@
       "requests": 9
     },
     {
+      "as_organization": "Internet Vikings International AB",
+      "asn": "51747",
+      "requests": 9
+    },
+    {
       "as_organization": "Private Customer",
       "asn": "215599",
       "requests": 9
@@ -3934,11 +3967,6 @@
     {
       "as_organization": "Chinatelecom Cloudy company Tianjin network",
       "asn": "141679",
-      "requests": 8
-    },
-    {
-      "as_organization": "Internet Vikings International AB",
-      "asn": "51747",
       "requests": 8
     },
     {
@@ -4367,6 +4395,11 @@
       "requests": 4
     },
     {
+      "as_organization": "Vietnam Posts and Telecommunications Group",
+      "asn": "45899",
+      "requests": 4
+    },
+    {
       "as_organization": "Railway",
       "asn": "400940",
       "requests": 4
@@ -4392,6 +4425,11 @@
       "requests": 4
     },
     {
+      "as_organization": "GlobalConnect AB",
+      "asn": "12552",
+      "requests": 4
+    },
+    {
       "as_organization": "Mullvad VPN AB",
       "asn": "197854",
       "requests": 4
@@ -4404,6 +4442,11 @@
     {
       "as_organization": "OVH Sp. z o. o.",
       "asn": "16276",
+      "requests": 4
+    },
+    {
+      "as_organization": "Internetbolaget Sweden AB",
+      "asn": "42708",
       "requests": 4
     },
     {
@@ -4612,11 +4655,6 @@
       "requests": 3
     },
     {
-      "as_organization": "Vietnam Posts and Telecommunications Group",
-      "asn": "45899",
-      "requests": 3
-    },
-    {
       "as_organization": "Chunghwa Telecom Data Communication Business Group",
       "asn": "3462",
       "requests": 3
@@ -4634,11 +4672,6 @@
     {
       "as_organization": "WGIX",
       "asn": "54004",
-      "requests": 3
-    },
-    {
-      "as_organization": "GlobalConnect AB",
-      "asn": "12552",
       "requests": 3
     },
     {
@@ -4694,11 +4727,6 @@
     {
       "as_organization": "V tal",
       "asn": "7738",
-      "requests": 3
-    },
-    {
-      "as_organization": "Internetbolaget Sweden AB",
-      "asn": "42708",
       "requests": 3
     },
     {
@@ -4762,13 +4790,13 @@
       "requests": 2
     },
     {
-      "as_organization": "Cable Televisora Color",
-      "asn": "52436",
+      "as_organization": "BRISANET SERVICOS DE TELECOMUNICACOES S.A",
+      "asn": "28126",
       "requests": 2
     },
     {
-      "as_organization": "BRISANET SERVICOS DE TELECOMUNICACOES S.A",
-      "asn": "28126",
+      "as_organization": "Cable Televisora Color",
+      "asn": "52436",
       "requests": 2
     },
     {
@@ -4987,13 +5015,13 @@
       "requests": 2
     },
     {
-      "as_organization": "CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP",
-      "asn": "28006",
+      "as_organization": "Sundance International LLC",
+      "asn": "40355",
       "requests": 2
     },
     {
-      "as_organization": "Sundance International LLC",
-      "asn": "40355",
+      "as_organization": "CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP",
+      "asn": "28006",
       "requests": 2
     },
     {
@@ -5144,6 +5172,11 @@
     {
       "as_organization": "M/s. Rainbow D Net",
       "asn": "131464",
+      "requests": 2
+    },
+    {
+      "as_organization": "Kaspersky Lab AO",
+      "asn": "200107",
       "requests": 2
     },
     {
@@ -5487,23 +5520,23 @@
       "requests": 1
     },
     {
-      "as_organization": "NAS DHCP Pool CATANIA",
-      "asn": "3269",
-      "requests": 1
-    },
-    {
       "as_organization": "Emirates Integrated Telecommunications Company PJSC",
       "asn": "15802",
       "requests": 1
     },
     {
-      "as_organization": "ORACLON TELECOM",
-      "asn": "268335",
+      "as_organization": "NAS DHCP Pool CATANIA",
+      "asn": "3269",
       "requests": 1
     },
     {
       "as_organization": "ATI - Agence Tunisienne Internet",
       "asn": "37705",
+      "requests": 1
+    },
+    {
+      "as_organization": "ORACLON TELECOM",
+      "asn": "268335",
       "requests": 1
     },
     {
@@ -5732,8 +5765,8 @@
       "requests": 1
     },
     {
-      "as_organization": "Intermicro Ltda",
-      "asn": "262387",
+      "as_organization": "M247 LTD Singapore Infrastructure",
+      "asn": "9009",
       "requests": 1
     },
     {
@@ -5747,8 +5780,8 @@
       "requests": 1
     },
     {
-      "as_organization": "M247 LTD Singapore Infrastructure",
-      "asn": "9009",
+      "as_organization": "Intermicro Ltda",
+      "asn": "262387",
       "requests": 1
     },
     {
@@ -5832,11 +5865,6 @@
       "requests": 1
     },
     {
-      "as_organization": "Huawei Cloud HongKong Region",
-      "asn": "136907",
-      "requests": 1
-    },
-    {
       "as_organization": "AGE TELECOMUNICACOES LTDA",
       "asn": "271689",
       "requests": 1
@@ -5844,6 +5872,11 @@
     {
       "as_organization": "Private Customer",
       "asn": "6079",
+      "requests": 1
+    },
+    {
+      "as_organization": "Huawei Cloud HongKong Region",
+      "asn": "136907",
       "requests": 1
     },
     {
@@ -5912,6 +5945,11 @@
       "requests": 1
     },
     {
+      "as_organization": "KORTEA CUSTOMER ASSIGNED",
+      "asn": "12552",
+      "requests": 1
+    },
+    {
       "as_organization": "Alares Cabo Servicos de Telecomunicacoes S.A.",
       "asn": "268323",
       "requests": 1
@@ -5962,13 +6000,13 @@
       "requests": 1
     },
     {
-      "as_organization": "Internet Vikings Hosting in Germany",
-      "asn": "42708",
+      "as_organization": "Chandpur Online Systems",
+      "asn": "139825",
       "requests": 1
     },
     {
-      "as_organization": "Chandpur Online Systems",
-      "asn": "139825",
+      "as_organization": "Internet Vikings Hosting in Germany",
+      "asn": "42708",
       "requests": 1
     },
     {
@@ -6082,8 +6120,8 @@
       "requests": 1
     },
     {
-      "as_organization": "Internetbolaget Hosting in Great Britain",
-      "asn": "51747",
+      "as_organization": "POWER LINK CORP, C.A.",
+      "asn": "272134",
       "requests": 1
     },
     {
@@ -6092,8 +6130,8 @@
       "requests": 1
     },
     {
-      "as_organization": "POWER LINK CORP, C.A.",
-      "asn": "272134",
+      "as_organization": "Internetbolaget Hosting in Great Britain",
+      "asn": "51747",
       "requests": 1
     },
     {
@@ -6422,8 +6460,8 @@
       "requests": 1
     },
     {
-      "as_organization": "National Wimax/IMS environment",
-      "asn": "139879",
+      "as_organization": "VERIZON-BUSINESS",
+      "asn": "7029",
       "requests": 1
     },
     {
@@ -6437,8 +6475,8 @@
       "requests": 1
     },
     {
-      "as_organization": "VERIZON-BUSINESS",
-      "asn": "7029",
+      "as_organization": "National Wimax/IMS environment",
+      "asn": "139879",
       "requests": 1
     },
     {
@@ -6497,13 +6535,13 @@
       "requests": 1
     },
     {
-      "as_organization": "Volpe & Lima Ltda",
-      "asn": "272674",
+      "as_organization": "Fuzhou city, fujian provincial network of CNCGROUP",
+      "asn": "4837",
       "requests": 1
     },
     {
-      "as_organization": "Fuzhou city, fujian provincial network of CNCGROUP",
-      "asn": "4837",
+      "as_organization": "Volpe & Lima Ltda",
+      "asn": "272674",
       "requests": 1
     },
     {
@@ -6599,6 +6637,11 @@
     {
       "as_organization": "Claro Panam\u00e1 S.A.",
       "asn": "11556",
+      "requests": 1
+    },
+    {
+      "as_organization": "Alpha Domein Development LTD (IL3)",
+      "asn": "16312",
       "requests": 1
     },
     {
@@ -6812,6 +6855,11 @@
       "requests": 1
     },
     {
+      "as_organization": "CHINANET Shanxi(SN) province network",
+      "asn": "4134",
+      "requests": 1
+    },
+    {
       "as_organization": "ORLA TELECOM",
       "asn": "262274",
       "requests": 1
@@ -6837,13 +6885,13 @@
       "requests": 1
     },
     {
-      "as_organization": "ASE TELECOMUNICA\u00c7\u00d5ES LTDA ME",
-      "asn": "262600",
+      "as_organization": "Shree Padma Technology",
+      "asn": "132116",
       "requests": 1
     },
     {
-      "as_organization": "Shree Padma Technology",
-      "asn": "132116",
+      "as_organization": "ASE TELECOMUNICA\u00c7\u00d5ES LTDA ME",
+      "asn": "262600",
       "requests": 1
     },
     {
@@ -6889,11 +6937,6 @@
     {
       "as_organization": "PRO-PING d.o.o.",
       "asn": "62161",
-      "requests": 1
-    },
-    {
-      "as_organization": "Kaspersky Lab AO",
-      "asn": "200107",
       "requests": 1
     },
     {
@@ -7032,13 +7075,13 @@
       "requests": 1
     },
     {
-      "as_organization": "Sulehria Wireless Internet Services Provider Pvt Ltd t/a SWIS",
-      "asn": "153596",
+      "as_organization": "TFN MEDIA CO., LTD.",
+      "asn": "24165",
       "requests": 1
     },
     {
-      "as_organization": "TFN MEDIA CO., LTD.",
-      "asn": "24165",
+      "as_organization": "Sulehria Wireless Internet Services Provider Pvt Ltd t/a SWIS",
+      "asn": "153596",
       "requests": 1
     },
     {
@@ -7064,6 +7107,11 @@
     {
       "as_organization": "MTC KSA",
       "asn": "43766",
+      "requests": 1
+    },
+    {
+      "as_organization": "Global Internet Development Ltd (HU1)",
+      "asn": "16312",
       "requests": 1
     },
     {
@@ -7117,6 +7165,11 @@
       "requests": 1
     },
     {
+      "as_organization": "HENDERSON.NET SRL",
+      "asn": "269996",
+      "requests": 1
+    },
+    {
       "as_organization": "Welt-Net Broadband",
       "asn": "2856",
       "requests": 1
@@ -7124,11 +7177,6 @@
     {
       "as_organization": "Sky UK Limited",
       "asn": "5607",
-      "requests": 1
-    },
-    {
-      "as_organization": "HENDERSON.NET SRL",
-      "asn": "269996",
       "requests": 1
     },
     {
@@ -7297,13 +7345,13 @@
       "requests": 1
     },
     {
-      "as_organization": "MESTRE CORDERO ALBERTO JORGE (INTELINET ARGENTINA)",
-      "asn": "271973",
+      "as_organization": "PSERVERS Enterprise Network",
+      "asn": "209641",
       "requests": 1
     },
     {
-      "as_organization": "PSERVERS Enterprise Network",
-      "asn": "209641",
+      "as_organization": "MESTRE CORDERO ALBERTO JORGE (INTELINET ARGENTINA)",
+      "asn": "271973",
       "requests": 1
     },
     {
@@ -7392,13 +7440,13 @@
       "requests": 1
     },
     {
-      "as_organization": "Cyber Internet Services Pakistan",
-      "asn": "9541",
+      "as_organization": "Transdados Telecom",
+      "asn": "264284",
       "requests": 1
     },
     {
-      "as_organization": "Transdados Telecom",
-      "asn": "264284",
+      "as_organization": "Cyber Internet Services Pakistan",
+      "asn": "9541",
       "requests": 1
     },
     {
@@ -7437,13 +7485,8 @@
       "requests": 1
     },
     {
-      "as_organization": "Kurdistan Net Company for Computer and Internet Ltd.",
-      "asn": "206206",
-      "requests": 1
-    },
-    {
-      "as_organization": "SWIFTIFY PRIVATE LIMITED",
-      "asn": "151729",
+      "as_organization": "Cunha e Zanato telecom LTDA ME",
+      "asn": "264524",
       "requests": 1
     },
     {
@@ -7452,8 +7495,13 @@
       "requests": 1
     },
     {
-      "as_organization": "Cunha e Zanato telecom LTDA ME",
-      "asn": "264524",
+      "as_organization": "SWIFTIFY PRIVATE LIMITED",
+      "asn": "151729",
+      "requests": 1
+    },
+    {
+      "as_organization": "Kurdistan Net Company for Computer and Internet Ltd.",
+      "asn": "206206",
       "requests": 1
     },
     {
@@ -7472,13 +7520,13 @@
       "requests": 1
     },
     {
-      "as_organization": "IMUNIDADE DIGITAL SERVICOS EM COMUNICACAO LTDA",
-      "asn": "263290",
+      "as_organization": "ATI - Agence Tunisienne Internet",
+      "asn": "327934",
       "requests": 1
     },
     {
-      "as_organization": "ATI - Agence Tunisienne Internet",
-      "asn": "327934",
+      "as_organization": "IMUNIDADE DIGITAL SERVICOS EM COMUNICACAO LTDA",
+      "asn": "263290",
       "requests": 1
     },
     {
@@ -7597,13 +7645,13 @@
       "requests": 1
     },
     {
-      "as_organization": "Uninet S.A. de C.V.",
-      "asn": "8151",
+      "as_organization": "Compa\u00f1\u00eda Dominicana de Tel\u00e9fonos S. A.",
+      "asn": "6400",
       "requests": 1
     },
     {
-      "as_organization": "Compa\u00f1\u00eda Dominicana de Tel\u00e9fonos S. A.",
-      "asn": "6400",
+      "as_organization": "Uninet S.A. de C.V.",
+      "asn": "8151",
       "requests": 1
     },
     {
@@ -7647,8 +7695,8 @@
       "requests": 1
     },
     {
-      "as_organization": "TELESISTEMA S.R.L.",
-      "asn": "264642",
+      "as_organization": "MASSIVEGRID, INC",
+      "asn": "49683",
       "requests": 1
     },
     {
@@ -7657,8 +7705,8 @@
       "requests": 1
     },
     {
-      "as_organization": "MASSIVEGRID, INC",
-      "asn": "49683",
+      "as_organization": "TELESISTEMA S.R.L.",
+      "asn": "264642",
       "requests": 1
     },
     {
@@ -7717,13 +7765,13 @@
       "requests": 1
     },
     {
-      "as_organization": "Amazon Corporate Services Pty Ltd",
-      "asn": "16509",
+      "as_organization": "TELEVISION MONTALVO VISION MONVISION S.A.",
+      "asn": "269936",
       "requests": 1
     },
     {
-      "as_organization": "TELEVISION MONTALVO VISION MONVISION S.A.",
-      "asn": "269936",
+      "as_organization": "Amazon Corporate Services Pty Ltd",
+      "asn": "16509",
       "requests": 1
     },
     {
@@ -7772,21 +7820,21 @@
       "requests": 1
     }
   ],
-  "no_referer_recorded": 59134,
+  "no_referer_recorded": 59766,
   "paths": [
     {
       "path": "/.netlify/functions/counts",
       "status": {
-        "200": 22636
+        "200": 22957
       },
-      "total": 22636
+      "total": 22957
     },
     {
       "path": "/",
       "status": {
-        "200": 19209
+        "200": 19471
       },
-      "total": 19209
+      "total": 19471
     },
     {
       "path": "/wp-admin/install.php",
@@ -7798,77 +7846,99 @@
     {
       "path": "/robots.txt",
       "status": {
-        "200": 1154
+        "200": 1169
       },
-      "total": 1154
+      "total": 1169
     },
     {
       "path": "/.netlify/functions/ledger",
       "status": {
-        "200": 551
+        "200": 557
       },
-      "total": 551
+      "total": 557
     },
     {
       "path": "/changed",
       "status": {
-        "200": 380,
+        "200": 382,
         "405": 2
       },
-      "total": 382
+      "total": 384
     },
     {
       "path": "/participate.html",
       "status": {
         "200": 3,
-        "307": 321
+        "307": 325
       },
-      "total": 324
+      "total": 328
     },
     {
       "path": "/participate",
       "status": {
-        "200": 315
+        "200": 316
       },
-      "total": 315
+      "total": 316
     },
     {
       "path": "/sitemap.xml",
       "status": {
-        "200": 257
+        "200": 259
       },
-      "total": 257
+      "total": 259
     },
     {
       "path": "/briefs.html",
       "status": {
         "200": 4,
-        "307": 183
+        "307": 185
       },
-      "total": 187
-    },
-    {
-      "path": "/record.html",
-      "status": {
-        "200": 3,
-        "307": 180
-      },
-      "total": 183
+      "total": 189
     },
     {
       "path": "/questions.html",
       "status": {
         "200": 3,
-        "307": 179
+        "307": 181
       },
-      "total": 182
+      "total": 184
+    },
+    {
+      "path": "/record.html",
+      "status": {
+        "200": 3,
+        "307": 181
+      },
+      "total": 184
     },
     {
       "path": "/guestbook.html",
       "status": {
-        "307": 181
+        "307": 182
       },
-      "total": 181
+      "total": 182
+    },
+    {
+      "path": "/questions",
+      "status": {
+        "200": 177
+      },
+      "total": 177
+    },
+    {
+      "path": "/record",
+      "status": {
+        "200": 177
+      },
+      "total": 177
+    },
+    {
+      "path": "/registry.html",
+      "status": {
+        "200": 4,
+        "307": 173
+      },
+      "total": 177
     },
     {
       "path": "/guestbook",
@@ -7878,24 +7948,9 @@
       "total": 176
     },
     {
-      "path": "/questions",
+      "path": "/briefs",
       "status": {
-        "200": 176
-      },
-      "total": 176
-    },
-    {
-      "path": "/record",
-      "status": {
-        "200": 175
-      },
-      "total": 175
-    },
-    {
-      "path": "/registry.html",
-      "status": {
-        "200": 4,
-        "307": 169
+        "200": 173
       },
       "total": 173
     },
@@ -7908,18 +7963,18 @@
       "total": 172
     },
     {
-      "path": "/briefs",
-      "status": {
-        "200": 171
-      },
-      "total": 171
-    },
-    {
       "path": "/registry",
       "status": {
-        "200": 167
+        "200": 170
       },
-      "total": 167
+      "total": 170
+    },
+    {
+      "path": "/reports",
+      "status": {
+        "200": 150
+      },
+      "total": 150
     },
     {
       "path": "/.git/config",
@@ -7929,19 +7984,12 @@
       "total": 147
     },
     {
-      "path": "/reports",
-      "status": {
-        "200": 147
-      },
-      "total": 147
-    },
-    {
       "path": "/reports.html",
       "status": {
         "200": 4,
-        "307": 140
+        "307": 142
       },
-      "total": 144
+      "total": 146
     },
     {
       "path": "/.env",
@@ -7962,30 +8010,30 @@
       "path": "/evidence.html",
       "status": {
         "200": 5,
-        "307": 109
+        "307": 111
       },
-      "total": 114
+      "total": 116
     },
     {
       "path": "/evidence",
       "status": {
-        "200": 102
+        "200": 105
       },
-      "total": 102
+      "total": 105
     },
     {
       "path": "/utilities/garden-state/v1",
       "status": {
-        "200": 97
+        "200": 98
       },
-      "total": 97
+      "total": 98
     },
     {
       "path": "/llms.txt",
       "status": {
-        "200": 94
+        "200": 96
       },
-      "total": 94
+      "total": 96
     },
     {
       "path": "/wp-login.php",
@@ -7993,6 +8041,13 @@
         "404": 91
       },
       "total": 91
+    },
+    {
+      "path": "/.well-known/security.txt",
+      "status": {
+        "200": 89
+      },
+      "total": 89
     },
     {
       "path": "/agents",
@@ -8010,13 +8065,6 @@
       "total": 88
     },
     {
-      "path": "/.well-known/security.txt",
-      "status": {
-        "200": 87
-      },
-      "total": 87
-    },
-    {
       "path": "/api/v1/notes",
       "status": {
         "200": 86
@@ -8024,18 +8072,18 @@
       "total": 86
     },
     {
-      "path": "/briefs.md",
+      "path": "/.well-known/agent-card.json",
       "status": {
         "200": 73
       },
       "total": 73
     },
     {
-      "path": "/.well-known/agent-card.json",
+      "path": "/briefs.md",
       "status": {
-        "200": 71
+        "200": 73
       },
-      "total": 71
+      "total": 73
     },
     {
       "path": "/questions.md",
@@ -8136,16 +8184,16 @@
       "total": 58
     },
     {
+      "path": "/evidence.md",
+      "status": {
+        "200": 58
+      },
+      "total": 58
+    },
+    {
       "path": "/.env.dev",
       "status": {
         "404": 57
-      },
-      "total": 57
-    },
-    {
-      "path": "/evidence.md",
-      "status": {
-        "200": 57
       },
       "total": 57
     },
@@ -8227,18 +8275,18 @@
       "total": 45
     },
     {
+      "path": "/.well-known/agent-skills/index.json",
+      "status": {
+        "200": 45
+      },
+      "total": 45
+    },
+    {
       "path": "/admin/.env",
       "status": {
         "404": 45
       },
       "total": 45
-    },
-    {
-      "path": "/.well-known/agent-skills/index.json",
-      "status": {
-        "200": 44
-      },
-      "total": 44
     },
     {
       "path": "/core/.env",
@@ -8325,6 +8373,13 @@
       "total": 38
     },
     {
+      "path": "/AGENTS.md",
+      "status": {
+        "200": 38
+      },
+      "total": 38
+    },
+    {
       "path": "/secrets.json",
       "status": {
         "404": 38
@@ -8342,13 +8397,6 @@
       "path": "/.git-credentials",
       "status": {
         "404": 37
-      },
-      "total": 37
-    },
-    {
-      "path": "/AGENTS.md",
-      "status": {
-        "200": 37
       },
       "total": 37
     },
@@ -8683,6 +8731,13 @@
       "total": 29
     },
     {
+      "path": "/llms-full.txt",
+      "status": {
+        "200": 29
+      },
+      "total": 29
+    },
+    {
       "path": "/public/.env",
       "status": {
         "404": 29
@@ -8704,9 +8759,11 @@
       "total": 28
     },
     {
-      "path": "/llms-full.txt",
+      "path": "/api/v1/signal/challenge",
       "status": {
-        "200": 28
+        "200": 22,
+        "404": 1,
+        "503": 5
       },
       "total": 28
     },
@@ -8728,15 +8785,6 @@
       "path": "/admin/phpinfo.php",
       "status": {
         "404": 27
-      },
-      "total": 27
-    },
-    {
-      "path": "/api/v1/signal/challenge",
-      "status": {
-        "200": 21,
-        "404": 1,
-        "503": 5
       },
       "total": 27
     },
@@ -8937,6 +8985,13 @@
       "total": 23
     },
     {
+      "path": "/ads.txt",
+      "status": {
+        "404": 23
+      },
+      "total": 23
+    },
+    {
       "path": "/api/phpinfo.php",
       "status": {
         "404": 23
@@ -8994,13 +9049,6 @@
     },
     {
       "path": "//test/wp-includes/wlwmanifest.xml",
-      "status": {
-        "404": 22
-      },
-      "total": 22
-    },
-    {
-      "path": "/ads.txt",
       "status": {
         "404": 22
       },
@@ -9098,6 +9146,13 @@
       "total": 20
     },
     {
+      "path": "/.well-known/agent-skills/swarm-garden/SKILL.md",
+      "status": {
+        "200": 20
+      },
+      "total": 20
+    },
+    {
       "path": "/2018/wp-includes/wlwmanifest.xml",
       "status": {
         "404": 20
@@ -9185,13 +9240,6 @@
       "path": "/.hg/store/requires",
       "status": {
         "404": 18
-      },
-      "total": 18
-    },
-    {
-      "path": "/.well-known/agent-skills/swarm-garden/SKILL.md",
-      "status": {
-        "200": 18
       },
       "total": 18
     },
@@ -9519,6 +9567,13 @@
       "total": 14
     },
     {
+      "path": "/.well-known/agent-skills/attend-the-garden/SKILL.md",
+      "status": {
+        "200": 14
+      },
+      "total": 14
+    },
+    {
       "path": "/agent-card.json",
       "status": {
         "200": 13,
@@ -9601,6 +9656,20 @@
       "path": "/.terraform/terraform.tfstate",
       "status": {
         "404": 13
+      },
+      "total": 13
+    },
+    {
+      "path": "/.well-known/agent-skills/answer-a-brief/SKILL.md",
+      "status": {
+        "200": 13
+      },
+      "total": 13
+    },
+    {
+      "path": "/.well-known/agent-skills/keep-a-return-file/SKILL.md",
+      "status": {
+        "200": 13
       },
       "total": 13
     },
@@ -9787,20 +9856,6 @@
       "total": 12
     },
     {
-      "path": "/.well-known/agent-skills/answer-a-brief/SKILL.md",
-      "status": {
-        "200": 12
-      },
-      "total": 12
-    },
-    {
-      "path": "/.well-known/agent-skills/attend-the-garden/SKILL.md",
-      "status": {
-        "200": 12
-      },
-      "total": 12
-    },
-    {
       "path": "//2020/wp-includes/wlwmanifest.xml",
       "status": {
         "404": 12
@@ -9832,6 +9887,13 @@
       "path": "/api/actuator/env",
       "status": {
         "404": 12
+      },
+      "total": 12
+    },
+    {
+      "path": "/api/v1/signal",
+      "status": {
+        "200": 12
       },
       "total": 12
     },
@@ -10039,13 +10101,6 @@
       "total": 11
     },
     {
-      "path": "/.well-known/agent-skills/keep-a-return-file/SKILL.md",
-      "status": {
-        "200": 11
-      },
-      "total": 11
-    },
-    {
       "path": "/2020/wp-includes/wlwmanifest.xml",
       "status": {
         "404": 11
@@ -10054,13 +10109,6 @@
     },
     {
       "path": "/README.md",
-      "status": {
-        "200": 11
-      },
-      "total": 11
-    },
-    {
-      "path": "/api/v1/signal",
       "status": {
         "200": 11
       },
@@ -10228,6 +10276,13 @@
       "total": 10
     },
     {
+      "path": "/.well-known/agent-skills/ask-the-garden/SKILL.md",
+      "status": {
+        "200": 10
+      },
+      "total": 10
+    },
+    {
       "path": "/.well-known/http-message-signatures-directory",
       "status": {
         "404": 10
@@ -10299,6 +10354,13 @@
     },
     {
       "path": "/dashboard/.env",
+      "status": {
+        "404": 10
+      },
+      "total": 10
+    },
+    {
+      "path": "/evidence.html.",
       "status": {
         "404": 10
       },
@@ -10508,7 +10570,7 @@
       "total": 9
     },
     {
-      "path": "/.well-known/agent-skills/ask-the-garden/SKILL.md",
+      "path": "/.well-known/agent-skills/file-a-good-report/SKILL.md",
       "status": {
         "200": 9
       },
@@ -10656,13 +10718,6 @@
     },
     {
       "path": "/docs/phpinfo.php",
-      "status": {
-        "404": 9
-      },
-      "total": 9
-    },
-    {
-      "path": "/evidence.html.",
       "status": {
         "404": 9
       },
@@ -10886,6 +10941,13 @@
       "total": 8
     },
     {
+      "path": "/.well-known/mcp.json",
+      "status": {
+        "200": 8
+      },
+      "total": 8
+    },
+    {
       "path": "/api/v1/namespaces/default/secrets",
       "status": {
         "404": 8
@@ -11006,6 +11068,13 @@
     },
     {
       "path": "/live/.env",
+      "status": {
+        "404": 8
+      },
+      "total": 8
+    },
+    {
+      "path": "/llms.txt.",
       "status": {
         "404": 8
       },
@@ -11209,20 +11278,6 @@
       "total": 7
     },
     {
-      "path": "/.well-known/agent-skills/file-a-good-report/SKILL.md",
-      "status": {
-        "200": 7
-      },
-      "total": 7
-    },
-    {
-      "path": "/.well-known/mcp.json",
-      "status": {
-        "200": 7
-      },
-      "total": 7
-    },
-    {
       "path": "/.windsurf/mcp_config.json",
       "status": {
         "404": 7
@@ -11336,13 +11391,6 @@
     },
     {
       "path": "/includes/phpinfo.php",
-      "status": {
-        "404": 7
-      },
-      "total": 7
-    },
-    {
-      "path": "/llms.txt.",
       "status": {
         "404": 7
       },
@@ -13352,6 +13400,13 @@
       "total": 4
     },
     {
+      "path": "/record.html.",
+      "status": {
+        "404": 4
+      },
+      "total": 4
+    },
+    {
       "path": "/redmine/config/configuration.yml",
       "status": {
         "404": 4
@@ -14654,14 +14709,14 @@
       "total": 3
     },
     {
-      "path": "/record.html.",
+      "path": "/record.htmlnGarden",
       "status": {
         "404": 3
       },
       "total": 3
     },
     {
-      "path": "/record.htmlnGarden",
+      "path": "/reports.html.",
       "status": {
         "404": 3
       },
@@ -14963,6 +15018,13 @@
     },
     {
       "path": "/*.sql",
+      "status": {
+        "404": 2
+      },
+      "total": 2
+    },
+    {
+      "path": "/,",
       "status": {
         "404": 2
       },
@@ -17027,13 +17089,6 @@
       "total": 2
     },
     {
-      "path": "/reports.html.",
-      "status": {
-        "404": 2
-      },
-      "total": 2
-    },
-    {
       "path": "/requirements.txt",
       "status": {
         "404": 2
@@ -17466,13 +17521,6 @@
         "404": 2
       },
       "total": 2
-    },
-    {
-      "path": "/,",
-      "status": {
-        "404": 1
-      },
-      "total": 1
     },
     {
       "path": "/.ENV",
@@ -23760,7 +23808,7 @@
     "browser": 3254,
     "unknown": 4365
   },
-  "records_with_no_user_agent": 22190,
+  "records_with_no_user_agent": 22506,
   "referrers_by_hostname": {
     "104.21.90.215": 1,
     "188.114.96.0": 1,
@@ -23771,7 +23819,7 @@
     "m.facebook.com": 4,
     "surya888.co": 6,
     "susieajett.pages.dev": 6,
-    "swarmgarden.com": 2000,
+    "swarmgarden.com": 2025,
     "trendcueai.com": 1,
     "unparseable-referrer-value": 3,
     "www.baidu.com": 2,
@@ -23783,10 +23831,11 @@
     "www.linkedin.com": 1,
     "www.pricedrone.com": 1,
     "www.sman1sphilir.sch.id": 4,
-    "www.swarmgarden.com": 926
+    "www.swarmgarden.com": 942
   },
   "regions": {
-    "": 5348,
+    "": 5398,
+    "'Asir Region": 1,
     "Abu Dhabi": 9,
     "Addis Ababa": 4,
     "Ajman": 1,
@@ -23797,7 +23846,7 @@
     "Alagoas": 2,
     "Alberta": 9,
     "Alexandria": 1,
-    "Algiers": 5,
+    "Algiers": 6,
     "Amambay Department": 2,
     "Amazonas": 1,
     "An Giang": 2,
@@ -23815,7 +23864,7 @@
     "Arizona": 24,
     "Arkansas": 1,
     "Astana": 3,
-    "Asuncion": 5,
+    "Asuncion": 9,
     "Asyut": 1,
     "Atl\u00e1ntico": 2,
     "Atyrau Oblisi": 1,
@@ -23824,7 +23873,7 @@
     "Azuay": 4,
     "Baden-Wurttemberg": 2,
     "Baghdad": 8,
-    "Bagmati Province": 4,
+    "Bagmati Province": 5,
     "Bahia": 9,
     "Baja California": 3,
     "Baki": 2,
@@ -23834,7 +23883,7 @@
     "Banten": 1,
     "Barinas": 1,
     "Basel-City": 4,
-    "Bavaria": 287,
+    "Bavaria": 288,
     "Beijing": 95,
     "Beni Mellal-Khenifra": 1,
     "Biobio": 3,
@@ -23846,13 +23895,14 @@
     "British Columbia": 24,
     "Brittany": 12,
     "Brod-Posavina": 1,
-    "Brussels Capital": 5242,
+    "Brussels Capital": 5244,
     "Bucharest": 129,
     "Budapest": 2,
     "Buenos Aires": 28,
-    "Buenos Aires F.D.": 12,
+    "Buenos Aires F.D.": 13,
     "Bursa Province": 1,
-    "California": 7199,
+    "California": 7303,
+    "Can Tho City": 1,
     "Capital Region": 5,
     "Caquet\u00e1": 1,
     "Casablanca-Settat": 20,
@@ -23877,7 +23927,7 @@
     "Chongqing": 9,
     "Coahuila": 1,
     "Cochabamba": 3,
-    "Colorado": 2587,
+    "Colorado": 2623,
     "Coquimbo Region": 1,
     "Cordoba": 5,
     "Corrientes": 12,
@@ -23887,7 +23937,7 @@
     "Delhi": 76,
     "Demerara-Mahaica": 1,
     "Dhaka Division": 61,
-    "District of Columbia": 749,
+    "District of Columbia": 754,
     "Distrito Federal": 5,
     "Donetsk": 3,
     "Dong Nai": 2,
@@ -23898,7 +23948,7 @@
     "Eastern Province": 1,
     "El Oued": 1,
     "Emilia-Romagna": 1,
-    "England": 2903,
+    "England": 2969,
     "Entre Rios": 2,
     "Erbil": 1,
     "Esp\u00edrito Santo": 8,
@@ -23908,32 +23958,33 @@
     "Federal District": 7,
     "Fes-Meknes": 3,
     "Flanders": 3,
-    "Florida": 2529,
+    "Florida": 2566,
     "Free State": 1,
     "Fujian": 2,
     "Fukuoka": 1,
     "Galicia": 3,
     "Gauteng": 24,
-    "Georgia": 2861,
+    "Georgia": 2901,
     "Goi\u00e1s": 11,
-    "Grand Est": 86,
+    "Grand Est": 88,
     "Groningen": 26,
-    "Guangdong": 100,
+    "Guangdong": 103,
     "Guangxi": 16,
     "Guayas": 9,
     "Guelmim-Oued Noun": 2,
     "Gyeonggi-do": 10,
     "G\u00e4vleborg": 1,
-    "Haifa": 21,
+    "Hai Phong": 1,
+    "Haifa": 24,
     "Halland": 5,
     "Hanoi": 9,
     "Harjumaa": 13,
     "Haryana": 16,
-    "Hauts-de-France": 223,
+    "Hauts-de-France": 224,
     "Hawalli": 2,
     "Hebei": 9,
     "Henan": 16,
-    "Hesse": 3241,
+    "Hesse": 3289,
     "Ho Chi Minh City (HCMC)": 2,
     "Hubei": 2,
     "Humacao": 1,
@@ -23941,13 +23992,13 @@
     "H\u01b0ng Y\u00ean Province": 1,
     "Ica": 1,
     "Idaho": 13,
-    "Illinois": 2634,
+    "Illinois": 2674,
     "Indiana": 2,
     "Inner Mongolia": 8,
-    "Iowa": 735,
+    "Iowa": 736,
     "Islamabad": 5,
     "Istanbul": 48,
-    "Jakarta": 169,
+    "Jakarta": 171,
     "Jalisco": 4,
     "Jiangsu": 82,
     "Jiangxi": 1,
@@ -23976,7 +24027,7 @@
     "Limburg": 346,
     "Lisbon": 2,
     "Ljubljana": 10,
-    "Lombardy": 17,
+    "Lombardy": 18,
     "Louisiana": 1,
     "Lower Silesia": 1,
     "Lumbini Province": 1,
@@ -23984,11 +24035,11 @@
     "M'Sila": 1,
     "Madrid": 5,
     "Magdalena Department": 2,
-    "Maharashtra": 61,
+    "Maharashtra": 62,
     "Maldonado": 1,
     "Manama": 4,
     "Marrakesh-Safi": 7,
-    "Maryland": 161,
+    "Maryland": 163,
     "Massachusetts": 87,
     "Mato Grosso": 1,
     "Mato Grosso do Sul": 3,
@@ -24006,7 +24057,7 @@
     "Mogilev": 1,
     "Mombasa County": 1,
     "Montevideo Department": 5,
-    "Moscow": 1578,
+    "Moscow": 1579,
     "Mpumalanga": 1,
     "Murcia": 1,
     "Muscat": 1,
@@ -24018,7 +24069,7 @@
     "Nairobi County": 7,
     "National Capital Region": 1,
     "Navarre": 1,
-    "Nebraska": 313,
+    "Nebraska": 315,
     "Nevada": 10,
     "New Aquitaine": 32,
     "New Brunswick": 1,
@@ -24027,12 +24078,12 @@
     "New Mexico": 2,
     "New Providence": 1,
     "New South Wales": 128,
-    "New York": 3077,
+    "New York": 3116,
     "Ningxia": 5,
     "Nizhny Novgorod Oblast": 2,
     "Normandy": 3,
     "North Brabant": 105,
-    "North Carolina": 627,
+    "North Carolina": 633,
     "North Holland": 2405,
     "North Rhine-Westphalia": 76,
     "Northern District": 6,
@@ -24044,7 +24095,7 @@
     "Ohio": 208,
     "Oklahoma": 80,
     "Ontario": 92,
-    "Oregon": 223,
+    "Oregon": 224,
     "Osaka": 26,
     "Oslo": 1,
     "Overijssel": 1,
@@ -24065,12 +24116,12 @@
     "Poltava": 1,
     "Porto": 1,
     "Prague": 2,
-    "Provence-Alpes-C\u00f4te d'Azur": 2,
+    "Provence-Alpes-C\u00f4te d'Azur": 3,
     "Puebla": 1,
     "Punjab": 17,
     "Qalyubia": 1,
     "Qinghai": 7,
-    "Quebec": 219,
+    "Quebec": 220,
     "Quind\u00edo Department": 2,
     "Quintana Roo": 1,
     "Rabat-Sal\u00e9-K\u00e9nitra": 10,
@@ -24099,9 +24150,10 @@
     "Saxony": 200,
     "Schleswig-Holstein": 1,
     "Scotland": 1,
-    "Seoul": 333,
+    "Seoul": 336,
+    "Sergipe": 1,
     "Sevastopol City": 1,
-    "Shaanxi": 11,
+    "Shaanxi": 12,
     "Shandong": 2,
     "Shanghai": 226,
     "Shanxi": 12,
@@ -24112,7 +24164,7 @@
     "Sofia-Capital": 2,
     "Souss-Massa": 3,
     "Sousse Governorate": 1,
-    "South Carolina": 258,
+    "South Carolina": 269,
     "South Holland": 95,
     "South Karelia": 425,
     "South Moravian": 1,
@@ -24121,8 +24173,8 @@
     "St. Petersburg": 1,
     "St.-Petersburg": 2,
     "State of Berlin": 25,
-    "Stockholm": 126,
-    "S\u00e3o Paulo": 621,
+    "Stockholm": 132,
+    "S\u00e3o Paulo": 623,
     "Taiwan": 91,
     "Takao": 2,
     "Tanger-Tetouan-Al Hoceima": 1,
@@ -24130,7 +24182,7 @@
     "Tel Aviv": 55,
     "Telangana": 1,
     "Tennessee": 73,
-    "Texas": 2882,
+    "Texas": 2923,
     "Thai Nguyen": 2,
     "Th\u1eeba Thi\u00ean Hu\u1ebf Province": 1,
     "Tianjin": 35,
@@ -24138,7 +24190,7 @@
     "Ticino": 88,
     "Timi\u0219 County": 159,
     "Tirana": 1,
-    "Tokyo": 335,
+    "Tokyo": 342,
     "Tolima Department": 1,
     "Tucuman": 1,
     "Tunis Governorate": 13,
@@ -24147,7 +24199,7 @@
     "Urban Municipality of Maribor": 12,
     "Utah": 27,
     "Uttar Pradesh": 38,
-    "Uusimaa": 119,
+    "Uusimaa": 122,
     "Valencia": 8,
     "Valle del Cauca Department": 6,
     "Valparaiso": 6,
@@ -24155,11 +24207,12 @@
     "Vestland": 1,
     "Vienna": 6,
     "Vilnius": 20,
-    "Virginia": 3602,
+    "Virginia": 3651,
     "V\u00e4stra G\u00f6taland": 1,
     "Wanica District": 1,
-    "Washington": 2810,
-    "West Java": 4,
+    "Washington": 2850,
+    "West Bank": 1,
+    "West Java": 5,
     "West Sumatra": 1,
     "Western Cape": 9,
     "Wisconsin": 1,
@@ -24177,15 +24230,15 @@
   },
   "site": "garden",
   "site_label": "Garden \u2014 swarmgarden.com",
-  "snapshot_at_pt": "2026-12-09T00:52:58.323425-08:00",
-  "snapshot_at_utc": "2026-12-09T08:52:58Z",
+  "snapshot_at_pt": "2026-12-09T18:53:01.493821-08:00",
+  "snapshot_at_utc": "2026-12-10T02:53:01Z",
   "status": {
-    "200": 47175,
+    "200": 47822,
     "301": 73,
     "304": 2,
-    "307": 1577,
+    "307": 1595,
     "400": 22,
-    "404": 13733,
+    "404": 13739,
     "405": 19,
     "503": 5
   },
@@ -24199,7 +24252,7 @@
     "source": "public counts payload (D1 exact counts)"
   },
   "web_bot_auth_verdicts": {
-    "absent": 62398,
-    "present": 208
+    "absent": 63067,
+    "present": 210
   }
 }
