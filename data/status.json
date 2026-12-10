@@ -1,25 +1,27 @@
 {
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 10, 2026, 12:52:58 AM PT",
-  "generated_at_utc": "2026-12-10T08:52:58Z",
+  "generated_at_pt": "Dec 10, 2026, 6:53:04 AM PT",
+  "generated_at_utc": "2026-12-10T14:53:04Z",
   "sites": {
     "advisory": {
-      "last_attempt_pt": "Dec 10, 2026, 12:52:58 AM PT",
-      "last_attempt_utc": "2026-12-10T08:52:58Z",
-      "last_success_pt": "Dec 10, 2026, 12:52:58 AM PT",
-      "last_success_utc": "2026-12-10T08:52:58Z",
-      "notes": [],
+      "last_attempt_pt": "Dec 10, 2026, 6:53:04 AM PT",
+      "last_attempt_utc": "2026-12-10T14:53:04Z",
+      "last_success_pt": "Dec 10, 2026, 6:53:04 AM PT",
+      "last_success_utc": "2026-12-10T14:53:04Z",
+      "notes": [
+        "The channel-knocks file was not refreshed this hour (the keyed pull carried no attempt aggregates).",
+        "The render-claims pull failed this hour; that file was not refreshed.",
+        "The referrer aggregates were not published this hour (the keyed stats pull or its referrer part was unavailable, flagged truncated, or failed its grouping cross-check); that part of the bundle was not refreshed."
+      ],
       "rendering_retirement_noted": true,
-      "state": "ok"
+      "state": "degraded"
     },
     "garden": {
-      "last_attempt_pt": "Dec 10, 2026, 12:52:58 AM PT",
-      "last_attempt_utc": "2026-12-10T08:52:58Z",
-      "last_success_pt": "Dec 10, 2026, 12:52:58 AM PT",
-      "last_success_utc": "2026-12-10T08:52:58Z",
-      "notes": [
-        "The record-reads fold could not be computed exactly this hour; the headline fetch figure was not refreshed rather than published under the old definition."
-      ],
+      "last_attempt_pt": "Dec 10, 2026, 6:53:04 AM PT",
+      "last_attempt_utc": "2026-12-10T14:53:04Z",
+      "last_success_pt": "Dec 10, 2026, 6:53:04 AM PT",
+      "last_success_utc": "2026-12-10T14:53:04Z",
+      "notes": [],
       "rendering_retirement_noted": true,
       "state": "ok"
     }
