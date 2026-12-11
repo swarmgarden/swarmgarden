@@ -1,4 +1,45 @@
 {
+  "bot_auth": {
+    "absent_total": 64597,
+    "by_name": [
+      {
+        "name": "(no claimed name)",
+        "records_with_signature_headers": 184
+      },
+      {
+        "name": "meta-webindexer",
+        "records_with_signature_headers": 28
+      }
+    ],
+    "note": "Signature-header presence (Signature, Signature-Input, or Signature-Agent) by claimed name. Presence is a claim, not a verification: no signature has been verified, and the platform's verified-bot verdict cannot fire on this hosting tier. signature_agent_hosts is deployment-forward from Oct 18, 2026 (evening): the hostnames signers name for their key directories, stored as claims.",
+    "present_total": 212,
+    "signature_agent_hosts": [
+      {
+        "host": "ahrefs.com",
+        "records": 140
+      },
+      {
+        "host": "crawler.exa.ai",
+        "records": 38
+      },
+      {
+        "host": "www.meta.com",
+        "records": 23
+      },
+      {
+        "host": "anticlone.de",
+        "records": 2
+      },
+      {
+        "host": "domainsbot.com",
+        "records": 2
+      },
+      {
+        "host": "probe.example.org",
+        "records": 1
+      }
+    ]
+  },
   "columns": [
     "name",
     "claimed",
@@ -13,20 +54,20 @@
     "rows": [
       {
         "by_purpose": {
-          "(none recorded)": 15545
+          "(none recorded)": 15615
         },
         "kind": "link-preview",
         "name": "facebookexternalhit",
         "operator": "Meta",
         "rdns": {
-          "not-offered": 15537
+          "not-offered": 15607
         },
-        "rdns_era_records": 15537,
-        "requests": 15540,
+        "rdns_era_records": 15607,
+        "requests": 15610,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 15540,
+          "unverifiable-no-list": 15610,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -153,14 +194,14 @@
         "name": "AhrefsBot",
         "operator": "(unlisted)",
         "rdns": {
-          "not-offered": 138
+          "not-offered": 140
         },
-        "rdns_era_records": 138,
-        "requests": 138,
+        "rdns_era_records": 140,
+        "requests": 140,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 138,
+          "unverifiable-no-list": 140,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -577,14 +618,14 @@
   },
   "era_note": "Verdicts exist only on records written since the verdict fields began (the Oct 18, 2026 deployment). Earlier records carry no verdict and are not counted here.",
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 11, 2026, 12:52:58 AM PT",
-  "generated_at_utc": "2026-12-11T08:52:58Z",
+  "generated_at_pt": "Dec 11, 2026, 6:52:57 AM PT",
+  "generated_at_utc": "2026-12-11T14:52:57Z",
   "rows": [
     {
-      "claimed": 15540,
+      "claimed": 15610,
       "name": "facebookexternalhit",
       "not-checked": 0,
-      "unverifiable-no-list": 15540,
+      "unverifiable-no-list": 15610,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -635,10 +676,10 @@
       "wrong-range": 0
     },
     {
-      "claimed": 138,
+      "claimed": 140,
       "name": "AhrefsBot",
       "not-checked": 0,
-      "unverifiable-no-list": 138,
+      "unverifiable-no-list": 140,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -816,6 +857,3184 @@
     }
   ],
   "site": "garden",
+  "sources": {
+    "days": {
+      "2026-10-19": {
+        "digest_requests": 240,
+        "distinct_sources": 111,
+        "names_per_source": {
+          "0": 101,
+          "1": 10,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 98,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Applebot": 1,
+          "Googlebot": 6,
+          "Meta Web Indexer": 3
+        }
+      },
+      "2026-10-20": {
+        "digest_requests": 1141,
+        "distinct_sources": 278,
+        "names_per_source": {
+          "0": 253,
+          "1": 22,
+          "2": 3,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 35,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 16,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 198,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 4,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 12,
+            "2": 3,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Applebot": 2,
+          "GPTBot": 1,
+          "GoogleOther": 3,
+          "Googlebot": 13,
+          "Meta Web Indexer": 4,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 3
+        }
+      },
+      "2026-10-21": {
+        "digest_requests": 915,
+        "distinct_sources": 214,
+        "names_per_source": {
+          "0": 178,
+          "1": 34,
+          "2": 2,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 22,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 9,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 139,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 8,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 25,
+            "2": 2,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Applebot": 11,
+          "GPTBot": 1,
+          "GoogleOther": 2,
+          "Googlebot": 16,
+          "Meta Web Indexer": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 4
+        }
+      },
+      "2026-10-22": {
+        "digest_requests": 1349,
+        "distinct_sources": 390,
+        "names_per_source": {
+          "0": 94,
+          "1": 294,
+          "2": 2,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 9,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 12,
+            "1": 27,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 69,
+            "1": 232,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 4,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 29,
+            "2": 2,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 24,
+          "Amazonbot": 3,
+          "Applebot": 19,
+          "GPTBot": 1,
+          "GoogleOther": 2,
+          "Googlebot": 12,
+          "OAI-SearchBot": 2,
+          "SemrushBot": 3,
+          "facebookexternalhit": 232
+        }
+      },
+      "2026-10-23": {
+        "digest_requests": 1350,
+        "distinct_sources": 497,
+        "names_per_source": {
+          "0": 148,
+          "1": 346,
+          "2": 3,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 16,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 14,
+            "1": 19,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 125,
+            "1": 278,
+            "2": 1,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 0,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 24,
+            "2": 2,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 2,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Amazonbot": 17,
+          "Applebot": 16,
+          "ChatGPT-User": 1,
+          "ClaudeBot": 1,
+          "GPTBot": 1,
+          "GoogleOther": 3,
+          "Googlebot": 9,
+          "Internet Archive": 2,
+          "Meta-ExternalAgent": 1,
+          "OAI-SearchBot": 3,
+          "SemrushBot": 16,
+          "facebookexternalhit": 282
+        }
+      },
+      "2026-10-24": {
+        "digest_requests": 1362,
+        "distinct_sources": 456,
+        "names_per_source": {
+          "0": 149,
+          "1": 307,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 15,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 14,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 120,
+            "1": 267,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 5,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 3,
+          "Amazonbot": 11,
+          "Applebot": 8,
+          "ClaudeBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 4,
+          "OAI-SearchBot": 2,
+          "SemrushBot": 6,
+          "facebookexternalhit": 271
+        }
+      },
+      "2026-10-25": {
+        "digest_requests": 1215,
+        "distinct_sources": 432,
+        "names_per_source": {
+          "0": 131,
+          "1": 301,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 5,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 114,
+            "1": 266,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 4,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 3,
+          "Amazonbot": 3,
+          "Applebot": 12,
+          "ClaudeBot": 1,
+          "GPTBot": 1,
+          "OAI-SearchBot": 3,
+          "SemrushBot": 12,
+          "facebookexternalhit": 266
+        }
+      },
+      "2026-10-26": {
+        "digest_requests": 1170,
+        "distinct_sources": 428,
+        "names_per_source": {
+          "0": 122,
+          "1": 305,
+          "2": 1,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 13,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 98,
+            "1": 279,
+            "2": 1,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 4,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 16,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Applebot": 12,
+          "ChatGPT-User": 1,
+          "ClaudeBot": 3,
+          "GPTBot": 1,
+          "Googlebot": 4,
+          "Meta Web Indexer": 4,
+          "OAI-SearchBot": 2,
+          "SemrushBot": 6,
+          "facebookexternalhit": 274
+        }
+      },
+      "2026-10-27": {
+        "digest_requests": 1283,
+        "distinct_sources": 414,
+        "names_per_source": {
+          "0": 108,
+          "1": 306,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 11,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 20,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 73,
+            "1": 266,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 18,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 20,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Applebot": 11,
+          "ClaudeBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 9,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 279
+        }
+      },
+      "2026-10-28": {
+        "digest_requests": 1151,
+        "distinct_sources": 396,
+        "names_per_source": {
+          "0": 104,
+          "1": 292,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 10,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 83,
+            "1": 265,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 11,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 13,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 2,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 4,
+          "Applebot": 8,
+          "GPTBot": 1,
+          "Googlebot": 5,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 272
+        }
+      },
+      "2026-10-29": {
+        "digest_requests": 1093,
+        "distinct_sources": 384,
+        "names_per_source": {
+          "0": 85,
+          "1": 299,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 12,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 64,
+            "1": 268,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 11,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 10,
+          "Applebot": 6,
+          "GPTBot": 1,
+          "Googlebot": 5,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 272
+        }
+      },
+      "2026-10-30": {
+        "digest_requests": 1479,
+        "distinct_sources": 399,
+        "names_per_source": {
+          "0": 111,
+          "1": 288,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 91,
+            "1": 263,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 4,
+            "1": 11,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Amazonbot": 8,
+          "Applebot": 1,
+          "GPTBot": 1,
+          "Googlebot": 5,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 271
+        }
+      },
+      "2026-10-31": {
+        "digest_requests": 1478,
+        "distinct_sources": 426,
+        "names_per_source": {
+          "0": 138,
+          "1": 288,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 14,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 20,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 98,
+            "1": 274,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 5,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 1,
+          "Applebot": 2,
+          "GPTBot": 1,
+          "Googlebot": 2,
+          "OAI-SearchBot": 3,
+          "SemrushBot": 3,
+          "facebookexternalhit": 274
+        }
+      },
+      "2026-11-01": {
+        "digest_requests": 1470,
+        "distinct_sources": 405,
+        "names_per_source": {
+          "0": 123,
+          "1": 282,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 15,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 21,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 85,
+            "1": 266,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 2,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Applebot": 3,
+          "GPTBot": 2,
+          "Googlebot": 2,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 270
+        }
+      },
+      "2026-11-02": {
+        "digest_requests": 1240,
+        "distinct_sources": 380,
+        "names_per_source": {
+          "0": 94,
+          "1": 286,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 15,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 11,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 68,
+            "1": 267,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 0,
+            "1": 16,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "GPTBot": 1,
+          "OAI-SearchBot": 3,
+          "PerplexityBot": 1,
+          "SemrushBot": 2,
+          "facebookexternalhit": 279
+        }
+      },
+      "2026-11-03": {
+        "digest_requests": 1279,
+        "distinct_sources": 404,
+        "names_per_source": {
+          "0": 120,
+          "1": 284,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 19,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 10,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 85,
+            "1": 263,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 6,
+            "1": 15,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 3,
+          "GPTBot": 1,
+          "Googlebot": 3,
+          "MJ12bot": 1,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 274
+        }
+      },
+      "2026-11-04": {
+        "digest_requests": 1044,
+        "distinct_sources": 381,
+        "names_per_source": {
+          "0": 97,
+          "1": 284,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 9,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 80,
+            "1": 269,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Bingbot": 2,
+          "GPTBot": 1,
+          "Googlebot": 3,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 275
+        }
+      },
+      "2026-11-05": {
+        "digest_requests": 1057,
+        "distinct_sources": 411,
+        "names_per_source": {
+          "0": 95,
+          "1": 316,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 8,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 12,
+            "1": 22,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 72,
+            "1": 276,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 13,
+          "Amazonbot": 9,
+          "GPTBot": 1,
+          "Googlebot": 9,
+          "Meta Web Indexer": 4,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 278
+        }
+      },
+      "2026-11-06": {
+        "digest_requests": 1245,
+        "distinct_sources": 427,
+        "names_per_source": {
+          "0": 135,
+          "1": 292,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 13,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 14,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 100,
+            "1": 263,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 8,
+            "1": 11,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 8,
+          "Bingbot": 1,
+          "GPTBot": 1,
+          "Googlebot": 7,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 270
+        }
+      },
+      "2026-11-07": {
+        "digest_requests": 1575,
+        "distinct_sources": 406,
+        "names_per_source": {
+          "0": 127,
+          "1": 279,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 9,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 6,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 110,
+            "1": 259,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 2,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Bingbot": 2,
+          "GPTBot": 1,
+          "Googlebot": 7,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 265
+        }
+      },
+      "2026-11-08": {
+        "digest_requests": 1291,
+        "distinct_sources": 367,
+        "names_per_source": {
+          "0": 99,
+          "1": 268,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 12,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 6,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 80,
+            "1": 252,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "GPTBot": 1,
+          "Googlebot": 8,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 256
+        }
+      },
+      "2026-11-09": {
+        "digest_requests": 1160,
+        "distinct_sources": 349,
+        "names_per_source": {
+          "0": 87,
+          "1": 262,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 4,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 72,
+            "1": 250,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 4,
+          "ChatGPT-User": 1,
+          "GPTBot": 1,
+          "Googlebot": 6,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 248
+        }
+      },
+      "2026-11-10": {
+        "digest_requests": 1094,
+        "distinct_sources": 351,
+        "names_per_source": {
+          "0": 64,
+          "1": 286,
+          "2": 1,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 5,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 50,
+            "1": 270,
+            "2": 1,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 2,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "ChatGPT-User": 1,
+          "GPTBot": 1,
+          "Googlebot": 9,
+          "Internet Archive": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 273
+        }
+      },
+      "2026-11-11": {
+        "digest_requests": 979,
+        "distinct_sources": 378,
+        "names_per_source": {
+          "0": 92,
+          "1": 286,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 10,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 70,
+            "1": 269,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 4,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "GPTBot": 1,
+          "Googlebot": 8,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 273
+        }
+      },
+      "2026-11-12": {
+        "digest_requests": 1090,
+        "distinct_sources": 371,
+        "names_per_source": {
+          "0": 100,
+          "1": 270,
+          "2": 0,
+          "3": 0,
+          "4+": 1
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 16,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 1
+          },
+          "named-other": {
+            "0": 9,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 70,
+            "1": 247,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 5,
+            "1": 11,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 1,
+          "Amazonbot": 6,
+          "Applebot": 1,
+          "Bingbot": 1,
+          "Bytespider": 1,
+          "CCBot": 1,
+          "ChatGPT-User": 1,
+          "Claude-SearchBot": 1,
+          "ClaudeBot": 1,
+          "Cohere": 1,
+          "GPTBot": 1,
+          "Googlebot": 6,
+          "Meta Web Indexer": 1,
+          "Meta-ExternalAgent": 1,
+          "Meta-ExternalFetcher": 1,
+          "OAI-SearchBot": 3,
+          "Perplexity-User": 1,
+          "PerplexityBot": 1,
+          "YouBot": 1,
+          "facebookexternalhit": 254
+        }
+      },
+      "2026-11-13": {
+        "digest_requests": 1172,
+        "distinct_sources": 515,
+        "names_per_source": {
+          "0": 214,
+          "1": 297,
+          "2": 4,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 21,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 74,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 105,
+            "1": 272,
+            "2": 4,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 14,
+            "1": 11,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Amazonbot": 8,
+          "GPTBot": 1,
+          "Googlebot": 6,
+          "Meta Web Indexer": 27,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 261
+        }
+      },
+      "2026-11-14": {
+        "digest_requests": 1214,
+        "distinct_sources": 405,
+        "names_per_source": {
+          "0": 121,
+          "1": 284,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 23,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 7,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 90,
+            "1": 266,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 8,
+          "ClaudeBot": 1,
+          "GPTBot": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 269
+        }
+      },
+      "2026-11-15": {
+        "digest_requests": 952,
+        "distinct_sources": 379,
+        "names_per_source": {
+          "0": 87,
+          "1": 292,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 14,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 6,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 63,
+            "1": 269,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 4,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 3,
+          "GPTBot": 1,
+          "Googlebot": 7,
+          "Meta Web Indexer": 1,
+          "OAI-SearchBot": 2,
+          "SemrushBot": 2,
+          "facebookexternalhit": 274
+        }
+      },
+      "2026-11-16": {
+        "digest_requests": 1687,
+        "distinct_sources": 788,
+        "names_per_source": {
+          "0": 494,
+          "1": 292,
+          "2": 2,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 11,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 186,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 245,
+            "1": 277,
+            "2": 2,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 52,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 1,
+          "Applebot": 1,
+          "Bingbot": 2,
+          "ChatGPT-User": 4,
+          "GPTBot": 1,
+          "Googlebot": 4,
+          "Meta Web Indexer": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 277
+        }
+      },
+      "2026-11-17": {
+        "digest_requests": 1146,
+        "distinct_sources": 393,
+        "names_per_source": {
+          "0": 104,
+          "1": 289,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 10,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 17,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 72,
+            "1": 276,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 5,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Amazonbot": 1,
+          "GPTBot": 1,
+          "Googlebot": 3,
+          "Meta-ExternalAgent": 2,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 280
+        }
+      },
+      "2026-11-18": {
+        "digest_requests": 1045,
+        "distinct_sources": 370,
+        "names_per_source": {
+          "0": 97,
+          "1": 273,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 3,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 4,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 88,
+            "1": 249,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 2,
+            "1": 15,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 4,
+          "GPTBot": 1,
+          "MJ12bot": 7,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 259
+        }
+      },
+      "2026-11-19": {
+        "digest_requests": 1108,
+        "distinct_sources": 370,
+        "names_per_source": {
+          "0": 67,
+          "1": 303,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 6,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 53,
+            "1": 265,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 11,
+          "Amazonbot": 1,
+          "Bingbot": 4,
+          "GPTBot": 1,
+          "Googlebot": 8,
+          "Meta-ExternalAgent": 1,
+          "OAI-SearchBot": 2,
+          "SemrushBot": 2,
+          "facebookexternalhit": 273
+        }
+      },
+      "2026-11-20": {
+        "digest_requests": 1180,
+        "distinct_sources": 370,
+        "names_per_source": {
+          "0": 90,
+          "1": 280,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 11,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 6,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 72,
+            "1": 266,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 2,
+          "Baiduspider": 1,
+          "GPTBot": 1,
+          "Googlebot": 3,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 268
+        }
+      },
+      "2026-11-21": {
+        "digest_requests": 1156,
+        "distinct_sources": 396,
+        "names_per_source": {
+          "0": 108,
+          "1": 288,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 10,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 5,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 92,
+            "1": 266,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 3,
+          "Amazonbot": 3,
+          "Applebot": 1,
+          "Bingbot": 3,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 274
+        }
+      },
+      "2026-11-22": {
+        "digest_requests": 1037,
+        "distinct_sources": 386,
+        "names_per_source": {
+          "0": 84,
+          "1": 301,
+          "2": 1,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 12,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 7,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 64,
+            "1": 279,
+            "2": 1,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 8,
+          "ChatGPT-User": 2,
+          "GPTBot": 1,
+          "Googlebot": 8,
+          "OAI-SearchBot": 3,
+          "SemrushBot": 3,
+          "facebookexternalhit": 276
+        }
+      },
+      "2026-11-23": {
+        "digest_requests": 928,
+        "distinct_sources": 372,
+        "names_per_source": {
+          "0": 70,
+          "1": 302,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 4,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 5,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 60,
+            "1": 275,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "residential-network": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 7,
+          "Bingbot": 2,
+          "GPTBot": 1,
+          "Googlebot": 8,
+          "OAI-SearchBot": 2,
+          "SemrushBot": 3,
+          "facebookexternalhit": 277
+        }
+      },
+      "2026-11-24": {
+        "digest_requests": 1152,
+        "distinct_sources": 387,
+        "names_per_source": {
+          "0": 95,
+          "1": 292,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 75,
+            "1": 276,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 6,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Applebot": 1,
+          "Bingbot": 2,
+          "GPTBot": 1,
+          "Googlebot": 5,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 278
+        }
+      },
+      "2026-11-25": {
+        "digest_requests": 1175,
+        "distinct_sources": 367,
+        "names_per_source": {
+          "0": 79,
+          "1": 288,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 5,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 4,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 68,
+            "1": 283,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 2,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 1,
+          "OAI-SearchBot": 1,
+          "facebookexternalhit": 284
+        }
+      },
+      "2026-11-26": {
+        "digest_requests": 1035,
+        "distinct_sources": 358,
+        "names_per_source": {
+          "0": 70,
+          "1": 288,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 4,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 7,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 58,
+            "1": 271,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 4,
+          "Amazonbot": 1,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 5,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 273
+        }
+      },
+      "2026-11-27": {
+        "digest_requests": 1123,
+        "distinct_sources": 378,
+        "names_per_source": {
+          "0": 85,
+          "1": 293,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 7,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 71,
+            "1": 273,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 3,
+          "Baiduspider": 2,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 6,
+          "OAI-SearchBot": 1,
+          "facebookexternalhit": 277
+        }
+      },
+      "2026-11-28": {
+        "digest_requests": 935,
+        "distinct_sources": 376,
+        "names_per_source": {
+          "0": 88,
+          "1": 278,
+          "2": 10,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 4,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 76,
+            "1": 262,
+            "2": 10,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 3,
+          "Bingbot": 2,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Meta Web Indexer": 24,
+          "OAI-SearchBot": 1,
+          "facebookexternalhit": 264
+        }
+      },
+      "2026-11-29": {
+        "digest_requests": 848,
+        "distinct_sources": 377,
+        "names_per_source": {
+          "0": 84,
+          "1": 293,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 4,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 70,
+            "1": 273,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 2,
+          "Bingbot": 3,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 3,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 279
+        }
+      },
+      "2026-11-30": {
+        "digest_requests": 1266,
+        "distinct_sources": 386,
+        "names_per_source": {
+          "0": 99,
+          "1": 287,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 25,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 3,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 66,
+            "1": 270,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 5,
+            "1": 8,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 6,
+          "ClaudeBot": 1,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 1,
+          "Meta Web Indexer": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 271
+        }
+      },
+      "2026-12-01": {
+        "digest_requests": 1200,
+        "distinct_sources": 408,
+        "names_per_source": {
+          "0": 87,
+          "1": 318,
+          "2": 3,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 15,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "commercial-bot": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 5,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 66,
+            "1": 290,
+            "2": 3,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 13,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Amazonbot": 4,
+          "ClaudeBot": 1,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 13,
+          "Meta Web Indexer": 13,
+          "OAI-SearchBot": 2,
+          "SemrushBot": 2,
+          "facebookexternalhit": 287
+        }
+      },
+      "2026-12-02": {
+        "digest_requests": 889,
+        "distinct_sources": 371,
+        "names_per_source": {
+          "0": 75,
+          "1": 296,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 4,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 3,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 68,
+            "1": 268,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 0,
+            "1": 15,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 4,
+          "Bingbot": 3,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 4,
+          "OAI-SearchBot": 4,
+          "facebookexternalhit": 277
+        }
+      },
+      "2026-12-03": {
+        "digest_requests": 1098,
+        "distinct_sources": 385,
+        "names_per_source": {
+          "0": 81,
+          "1": 294,
+          "2": 10,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 9,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 4,
+            "1": 12,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 65,
+            "1": 268,
+            "2": 10,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 14,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 11,
+          "Amazonbot": 1,
+          "GPTBot": 1,
+          "Meta-ExternalAgent": 26,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 273
+        }
+      },
+      "2026-12-04": {
+        "digest_requests": 1258,
+        "distinct_sources": 386,
+        "names_per_source": {
+          "0": 108,
+          "1": 278,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 7,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 7,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 87,
+            "1": 266,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 7,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 3,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 2,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 266
+        }
+      },
+      "2026-12-05": {
+        "digest_requests": 903,
+        "distinct_sources": 379,
+        "names_per_source": {
+          "0": 89,
+          "1": 290,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 2,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 81,
+            "1": 278,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 6,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 2,
+          "GPTBot": 1,
+          "Googlebot": 6,
+          "Meta Web Indexer": 2,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 275
+        }
+      },
+      "2026-12-06": {
+        "digest_requests": 1105,
+        "distinct_sources": 374,
+        "names_per_source": {
+          "0": 101,
+          "1": 272,
+          "2": 1,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 9,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 78,
+            "1": 267,
+            "2": 1,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 6,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Amazonbot": 3,
+          "Applebot": 1,
+          "ClaudeBot": 1,
+          "DotBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 1,
+          "Meta Web Indexer": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 262
+        }
+      },
+      "2026-12-07": {
+        "digest_requests": 1236,
+        "distinct_sources": 359,
+        "names_per_source": {
+          "0": 71,
+          "1": 288,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 4,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 6,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 59,
+            "1": 278,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 2,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 2,
+          "GPTBot": 1,
+          "Googlebot": 3,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 278
+        }
+      },
+      "2026-12-08": {
+        "digest_requests": 892,
+        "distinct_sources": 369,
+        "names_per_source": {
+          "0": 84,
+          "1": 285,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 2,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 7,
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 72,
+            "1": 268,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 3,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 3,
+          "Bingbot": 2,
+          "ClaudeBot": 2,
+          "GPTBot": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 272
+        }
+      },
+      "2026-12-09": {
+        "digest_requests": 876,
+        "distinct_sources": 383,
+        "names_per_source": {
+          "0": 93,
+          "1": 290,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 3,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 8,
+            "1": 13,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 81,
+            "1": 257,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 1,
+            "1": 11,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "Amazonbot": 11,
+          "Bingbot": 3,
+          "GPTBot": 1,
+          "Googlebot": 6,
+          "OAI-SearchBot": 2,
+          "facebookexternalhit": 265
+        }
+      },
+      "2026-12-10": {
+        "digest_requests": 1132,
+        "distinct_sources": 334,
+        "names_per_source": {
+          "0": 60,
+          "1": 274,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 8,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "named-other": {
+            "0": 5,
+            "1": 4,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 45,
+            "1": 257,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "not-checked": {
+            "0": 2,
+            "1": 10,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "operator-crawler": {
+            "0": 0,
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "Amazonbot": 4,
+          "Bingbot": 2,
+          "ClaudeBot": 1,
+          "GPTBot": 1,
+          "Googlebot": 1,
+          "OAI-SearchBot": 3,
+          "facebookexternalhit": 262
+        }
+      },
+      "2026-12-11": {
+        "digest_requests": 226,
+        "distinct_sources": 101,
+        "names_per_source": {
+          "0": 23,
+          "1": 78,
+          "2": 0,
+          "3": 0,
+          "4+": 0
+        },
+        "names_per_source_by_origin": {
+          "named-other": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
+          "none": {
+            "0": 23,
+            "1": 76,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          }
+        },
+        "sources_by_name": {
+          "AhrefsBot": 2,
+          "facebookexternalhit": 76
+        }
+      }
+    },
+    "note": "Distinct source addresses per Pacific day, from the source digest (a one-way digest of the Pacific date and the source address only \u2014 no user-agent). Digest values are never published; only these aggregates. A distinct source address is not a visitor, an agent, or an operator, and daily distincts are never summed into a longer span. Era-forward from the Oct 19, 2026 W10 deployment; earlier records carry no source digest and are outside the series."
+  },
   "subclasses": {
     "folds": {
       "agent_claimed_operator_purpose": {
@@ -846,7 +4065,7 @@
           "other": 23
         },
         "Meta": {
-          "(none recorded)": 15668,
+          "(none recorded)": 15738,
           "training": 66,
           "user-triggered": 2
         },
@@ -867,18 +4086,96 @@
         }
       },
       "asn_operator_type": {
-        "cdn": 26422,
+        "cdn": 26531,
         "cloud-hosting": 3022,
         "education": 10,
-        "other": 26249,
+        "other": 26332,
         "search-platform": 8744,
         "security-research": 34,
         "telecom-isp": 138
       },
-      "by_class": null,
-      "header_profile": null,
-      "origin_category": null,
-      "protocol": null
+      "by_class": {
+        "agent-claimed": {},
+        "automation": {
+          "generic-bot-token": 1105,
+          "http-library/tool: axios": 4,
+          "http-library/tool: curl": 794,
+          "http-library/tool: go-http-client": 77,
+          "http-library/tool: headless-chrome": 8,
+          "http-library/tool: java": 1,
+          "http-library/tool: python-aiohttp": 27,
+          "http-library/tool: python-httpx": 11,
+          "http-library/tool: python-requests": 62,
+          "named-crawler (dictionary)": 1134,
+          "other-automation": 9
+        },
+        "browser": {
+          "chrome": 8964,
+          "edge": 240,
+          "firefox": 440,
+          "opera": 18,
+          "safari": 2780
+        },
+        "unknown": {
+          "library/tool: scrapy": 6,
+          "no-UA": 23117,
+          "token: (all other tokens, small-n folded)": 112,
+          "token: Bun": 179,
+          "token: Dalvik": 15,
+          "token: Hello": 260,
+          "token: Mozilla": 6521,
+          "token: Mozlila": 48,
+          "token: TLM-Audit-Scanner": 66,
+          "token: facebookexternalhit": 15614,
+          "token: fasthttp": 12,
+          "token: http:": 1555,
+          "token: panscient.com": 45,
+          "token: swarm-garden-export": 265,
+          "token: swarm-garden-snapshot": 557
+        }
+      },
+      "header_profile": {
+        "browser-like": 2068,
+        "minimal": 51615,
+        "partial": 7061
+      },
+      "headless_markers_by_class": {
+        "automation": 8
+      },
+      "origin_category": {
+        "cloud-hosting": 8064,
+        "commercial-bot": 69,
+        "named-other": 1931,
+        "none": 48617,
+        "not-checked": 1189,
+        "operator-crawler": 859,
+        "residential-network": 15
+      },
+      "protocol": {
+        "h1.0": 43,
+        "h1.1": 19677,
+        "h2": 40917,
+        "h3": 107
+      },
+      "ua_completeness": {
+        "comment-no-version": 1,
+        "empty": 23117,
+        "full": 37627,
+        "product+version": 2414,
+        "product-only": 1650
+      },
+      "ua_family": {
+        "axios": 4,
+        "curl": 794,
+        "go-http-client": 77,
+        "headless-chrome": 8,
+        "java": 1,
+        "other": 63819,
+        "python-aiohttp": 27,
+        "python-httpx": 11,
+        "python-requests": 62,
+        "scrapy": 6
+      }
     },
     "note": "Cross-tab views over the frozen top classes \u2014 never reclassifications. UA-derived folds are computed from the stored UA strings; origin, header-profile and protocol folds are era-forward from the Oct 19, 2026 W6 deployment. The ASN operator type is a descriptive keyword heuristic over the AS organisation string."
   }
