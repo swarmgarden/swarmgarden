@@ -13,20 +13,20 @@
     "rows": [
       {
         "by_purpose": {
-          "(none recorded)": 16309
+          "(none recorded)": 16387
         },
         "kind": "link-preview",
         "name": "facebookexternalhit",
         "operator": "Meta",
         "rdns": {
-          "not-offered": 16297
+          "not-offered": 16375
         },
-        "rdns_era_records": 16297,
-        "requests": 16302,
+        "rdns_era_records": 16375,
+        "requests": 16380,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 16302,
+          "unverifiable-no-list": 16380,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -107,21 +107,21 @@
       },
       {
         "by_purpose": {
-          "search": 450
+          "search": 451
         },
         "kind": "search",
         "name": "OAI-SearchBot",
         "operator": "OpenAI",
         "rdns": {
-          "not-offered": 448
+          "not-offered": 449
         },
-        "rdns_era_records": 448,
-        "requests": 448,
+        "rdns_era_records": 449,
+        "requests": 449,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
           "unverifiable-no-list": 0,
-          "verified-range": 443,
+          "verified-range": 444,
           "wrong-range": 5
         },
         "verified_share_of_checkable": "98.9%",
@@ -235,42 +235,42 @@
       },
       {
         "by_purpose": {
-          "user-triggered": 122
+          "user-triggered": 124
         },
         "kind": "user-triggered",
         "name": "ChatGPT-User",
         "operator": "OpenAI",
         "rdns": {
-          "not-offered": 122
+          "not-offered": 124
         },
-        "rdns_era_records": 122,
-        "requests": 122,
+        "rdns_era_records": 124,
+        "requests": 124,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
           "unverifiable-no-list": 0,
-          "verified-range": 108,
+          "verified-range": 110,
           "wrong-range": 14
         },
-        "verified_share_of_checkable": "88.5%",
+        "verified_share_of_checkable": "88.7%",
         "wba_present": 0
       },
       {
         "by_purpose": {
-          "undeclared": 120
+          "undeclared": 121
         },
         "kind": "undeclared",
         "name": "Amazonbot",
         "operator": "Amazon",
         "rdns": {
-          "not-offered": 120
+          "not-offered": 121
         },
-        "rdns_era_records": 120,
-        "requests": 120,
+        "rdns_era_records": 121,
+        "requests": 121,
         "top_class": "agent-claimed",
         "verdicts": {
           "not-checked": 0,
-          "unverifiable-no-list": 120,
+          "unverifiable-no-list": 121,
           "verified-range": 0,
           "wrong-range": 0
         },
@@ -643,14 +643,14 @@
   },
   "era_note": "Verdicts exist only on records written since the verdict fields began (the Oct 18, 2026 deployment). Earlier records carry no verdict and are not counted here.",
   "format": "swarm-garden-data/v1",
-  "generated_at_pt": "Dec 13, 2026, 6:52:57 AM PT",
-  "generated_at_utc": "2026-12-13T14:52:57Z",
+  "generated_at_pt": "Dec 13, 2026, 12:53:03 PM PT",
+  "generated_at_utc": "2026-12-13T20:53:03Z",
   "rows": [
     {
-      "claimed": 16302,
+      "claimed": 16380,
       "name": "facebookexternalhit",
       "not-checked": 0,
-      "unverifiable-no-list": 16302,
+      "unverifiable-no-list": 16380,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -683,11 +683,11 @@
       "wrong-range": 7
     },
     {
-      "claimed": 448,
+      "claimed": 449,
       "name": "OAI-SearchBot",
       "not-checked": 0,
       "unverifiable-no-list": 0,
-      "verified-range": 443,
+      "verified-range": 444,
       "verified_share_of_checkable": "98.9%",
       "wrong-range": 5
     },
@@ -737,19 +737,19 @@
       "wrong-range": 0
     },
     {
-      "claimed": 122,
+      "claimed": 124,
       "name": "ChatGPT-User",
       "not-checked": 0,
       "unverifiable-no-list": 0,
-      "verified-range": 108,
-      "verified_share_of_checkable": "88.5%",
+      "verified-range": 110,
+      "verified_share_of_checkable": "88.7%",
       "wrong-range": 14
     },
     {
-      "claimed": 120,
+      "claimed": 121,
       "name": "Amazonbot",
       "not-checked": 0,
-      "unverifiable-no-list": 120,
+      "unverifiable-no-list": 121,
       "verified-range": 0,
       "verified_share_of_checkable": "\u2014",
       "wrong-range": 0
@@ -4367,33 +4367,40 @@
         }
       },
       "2026-12-13": {
-        "digest_requests": 218,
-        "distinct_sources": 114,
+        "digest_requests": 318,
+        "distinct_sources": 203,
         "names_per_source": {
-          "0": 28,
-          "1": 86,
+          "0": 44,
+          "1": 159,
           "2": 0,
           "3": 0,
           "4+": 0
         },
         "names_per_source_by_origin": {
+          "cloud-hosting": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4+": 0
+          },
           "named-other": {
             "0": 2,
-            "1": 1,
+            "1": 2,
             "2": 0,
             "3": 0,
             "4+": 0
           },
           "none": {
-            "0": 25,
-            "1": 81,
+            "0": 39,
+            "1": 151,
             "2": 0,
             "3": 0,
             "4+": 0
           },
           "not-checked": {
-            "0": 1,
-            "1": 3,
+            "0": 2,
+            "1": 5,
             "2": 0,
             "3": 0,
             "4+": 0
@@ -4407,10 +4414,12 @@
           }
         },
         "sources_by_name": {
-          "Amazonbot": 1,
+          "Amazonbot": 2,
           "Bingbot": 1,
+          "ChatGPT-User": 2,
           "GPTBot": 1,
-          "facebookexternalhit": 83
+          "OAI-SearchBot": 1,
+          "facebookexternalhit": 152
         }
       }
     },
@@ -4420,7 +4429,7 @@
     "folds": {
       "agent_claimed_operator_purpose": {
         "Amazon": {
-          "undeclared": 120
+          "undeclared": 121
         },
         "Anthropic": {
           "training": 259
@@ -4450,7 +4459,7 @@
           "other": 1244
         },
         "Meta": {
-          "(none recorded)": 16567,
+          "(none recorded)": 16645,
           "training": 52,
           "user-triggered": 2
         },
@@ -4458,9 +4467,9 @@
           "(none recorded)": 541
         },
         "OpenAI": {
-          "search": 450,
+          "search": 451,
           "training": 112,
-          "user-triggered": 122
+          "user-triggered": 124
         },
         "Perplexity": {
           "search": 33
@@ -4476,33 +4485,33 @@
         }
       },
       "asn_operator_type": {
-        "cdn": 2784,
-        "cloud-hosting": 4247,
+        "cdn": 2785,
+        "cloud-hosting": 4252,
         "education": 6,
-        "other": 30775,
+        "other": 30868,
         "search-platform": 16633,
         "security-research": 35,
-        "telecom-isp": 101
+        "telecom-isp": 102
       },
       "by_class": null,
       "header_profile": {
-        "browser-like": 2095,
-        "minimal": 28737,
-        "partial": 15885
+        "browser-like": 2096,
+        "minimal": 28821,
+        "partial": 15900
       },
       "origin_category": {
-        "cloud-hosting": 6154,
+        "cloud-hosting": 6155,
         "commercial-bot": 155,
-        "named-other": 2467,
-        "none": 28945,
-        "not-checked": 884,
+        "named-other": 2468,
+        "none": 29040,
+        "not-checked": 887,
         "operator-crawler": 8108,
         "residential-network": 4
       },
       "protocol": {
         "h1.0": 255,
-        "h1.1": 22293,
-        "h2": 24076,
+        "h1.1": 22306,
+        "h2": 24163,
         "h3": 93
       }
     },
